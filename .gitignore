@@ -18,6 +18,7 @@
 *.obj
 bin/
 obj/
+__pycache__/
 
 # ==========================================
 # 3. Test-Ergebnisse & Abdeckung

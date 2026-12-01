@@ -16,6 +16,8 @@ KIND_FOLDERS = {
 }
 FOLDER_TO_KIND = {v.lower(): k for k, v in KIND_FOLDERS.items()}
 FILE_SUFFIXES = (".s7dcl", ".s7res", ".xml")
+# Same rule as SKILL.md Safe(): folder segments only; file stems stay TIA names.
+_INVALID_FS = '<>:"/\\|?*'
 
 
 def load_json(path: str | Path) -> Any:
@@ -39,6 +41,30 @@ def unwrap_mcp_data(payload: Any) -> Any:
         if "data" in payload:
             return payload["data"]
     return payload
+
+
+def safe_segment(name: str | None) -> str:
+    """Filesystem folder segment: invalid path characters → `_` (SKILL.md Safe())."""
+    if name is None:
+        return "_"
+    chars: list[str] = []
+    for ch in str(name):
+        if ch in _INVALID_FS or ord(ch) < 32:
+            chars.append("_")
+        else:
+            chars.append(ch)
+    text = "".join(chars).rstrip(" .")
+    return text if text else "_"
+
+
+def fs_key_path(path: list[str] | tuple[str, ...]) -> tuple[str, ...]:
+    return tuple(safe_segment(p) for p in path)
+
+
+def same_fs_name(left: str | None, right: str | None) -> bool:
+    if left is None or right is None:
+        return False
+    return left == right or safe_segment(left) == safe_segment(right)
 
 
 def prop(obj: dict, *names: str, default=None):
@@ -128,11 +154,16 @@ def rel_to_workspace(workspace: Path, absolute: str | Path) -> str:
     return str(rel).replace("/", "\\")
 
 
-def discover_element_files(workspace: Path, project_name: str, plc_name: str, kind: str, name: str, tia_path: list[str]) -> list[str]:
+def element_kind_dir(workspace: Path, project_name: str, plc_name: str, kind: str, tia_path: list[str]) -> Path:
     folder = KIND_FOLDERS[kind]
-    kind_dir = workspace / project_name / plc_name / folder
+    kind_dir = workspace / safe_segment(project_name) / safe_segment(plc_name) / folder
     for part in tia_path:
-        kind_dir = kind_dir / part
+        kind_dir = kind_dir / safe_segment(part)
+    return kind_dir
+
+
+def discover_element_files(workspace: Path, project_name: str, plc_name: str, kind: str, name: str, tia_path: list[str]) -> list[str]:
+    kind_dir = element_kind_dir(workspace, project_name, plc_name, kind, tia_path)
     files: list[str] = []
     for suffix in FILE_SUFFIXES:
         candidate = kind_dir / f"{name}{suffix}"
@@ -141,14 +172,16 @@ def discover_element_files(workspace: Path, project_name: str, plc_name: str, ki
     return files
 
 
-def map_rel_file_to_element(project_name: str, rel_file: str) -> dict | None:
+def map_rel_file_to_element(project_name: str, rel_file: str, plc_name: str | None = None) -> dict | None:
     """Map workspace-relative file to kind/name/path. Returns None if not a PLC element file."""
     parts = Path(rel_file.replace("\\", "/")).parts
     if len(parts) < 4:
         return None
-    if parts[0] != project_name:
+    if not same_fs_name(parts[0], project_name):
         return None
-    plc_name = parts[1]
+    disk_plc = parts[1]
+    if plc_name is not None and not same_fs_name(disk_plc, plc_name):
+        return None
     kind_folder = parts[2]
     kind = FOLDER_TO_KIND.get(kind_folder.lower())
     if kind is None:
@@ -160,7 +193,7 @@ def map_rel_file_to_element(project_name: str, rel_file: str) -> dict | None:
     stem = Path(file_name).stem
     tia_path = list(parts[3:-1])
     return {
-        "plcName": plc_name,
+        "plcName": plc_name if plc_name is not None else disk_plc,
         "kind": kind,
         "name": stem,
         "path": tia_path,
@@ -168,10 +201,31 @@ def map_rel_file_to_element(project_name: str, rel_file: str) -> dict | None:
     }
 
 
+def resolve_element_key(
+    kind: str,
+    name: str,
+    disk_path: list[str],
+    *indexes: dict,
+) -> tuple[str, str, tuple[str, ...]]:
+    """Match a Safe() disk path to a TIA/catalog key; fall back to the disk path."""
+    exact = element_key(kind, name, disk_path)
+    for index in indexes:
+        if exact in index:
+            return exact
+    want = fs_key_path(disk_path)
+    for index in indexes:
+        for key in index:
+            if key[0] == kind and key[1] == name and fs_key_path(key[2]) == want:
+                return key
+    return exact
+
+
 def list_items_from_payload(kind: str, payload: Any) -> list[dict]:
     data = unwrap_mcp_data(payload)
-    if isinstance(data, dict) and "Items" in data:
-        data = data["Items"]
+    if isinstance(data, dict):
+        wrapped = prop(data, "Items")
+        if wrapped is not None:
+            data = wrapped
     if not isinstance(data, list):
         raise ValueError(f"Expected list Data for {kind}, got {type(data).__name__}")
     items: list[dict] = []

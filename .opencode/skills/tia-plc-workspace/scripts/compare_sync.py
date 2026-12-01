@@ -25,6 +25,7 @@ from catalog_lib import (
     map_rel_file_to_element,
     markdown_table,
     newest_file_mtime,
+    resolve_element_key,
     save_json,
     utc_equal,
 )
@@ -91,10 +92,10 @@ def main(argv: list[str] | None = None) -> int:
     file_changed_keys: set[tuple] = set()
     files_by_key: dict[tuple, list[str]] = {}
     for rel in changed_files:
-        mapped = map_rel_file_to_element(project, rel)
-        if mapped is None or mapped["plcName"] != args.plc:
+        mapped = map_rel_file_to_element(project, rel, plc_name=args.plc)
+        if mapped is None:
             continue
-        key = element_key(mapped["kind"], mapped["name"], mapped["path"])
+        key = resolve_element_key(mapped["kind"], mapped["name"], mapped["path"], tia_idx, cat_idx)
         file_changed_keys.add(key)
         files_by_key.setdefault(key, []).append(mapped["file"])
 

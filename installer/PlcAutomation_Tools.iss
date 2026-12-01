@@ -1,4 +1,4 @@
-; Installer für PlcAutomation Tools (REST-API + TIA-MCP + PlcSim-MCP) ab 1.5.0.
+; Installer für PlcAutomation Tools (REST-API + TIA-MCP + PlcSim-MCP) ab 1.5.1.
 ; Wird von scripts\Build-Installer.ps1 gebaut. StageDir: TiaREST\runtimes\v20|v21, TiaMCP, PlcSimMCP.
 ; Wizard: Mehrfachauswahl TIA-Versionen, Einfachauswahl PLCSIM-Advanced-API;
 ; schreibt MCP RestInstances und je Runtime appsettings.json (inkl. PlcSimApiVersion).
@@ -6,7 +6,7 @@
 ; Silent: /GIT=1 /PYTHON=1 /VSCODE=1 /PLCSIMVERSION=8.0|auto|off
 
 #ifndef AppVersion
-  #define AppVersion "1.5.0"
+  #define AppVersion "1.5.1"
 #endif
 #ifndef StageDir
   #define StageDir "stage"

@@ -11,17 +11,18 @@ metadata:
 
 # TIA PLC Workspace
 
-Work on TIA Portal PLC software through the **PlcAutomation MCP** and a **local file + git workspace**. TIA remains the compiler and source of truth for semantics; git detects changes.
+Work on TIA Portal PLC software through the **TiaPortal MCP** (`tia_*`) and a **local file + git workspace**. TIA remains the compiler and source of truth for semantics; git detects changes.
 
 Read [mcp-tools.md](mcp-tools.md) only when a tool's parameters or result fields are unclear. Read [s7dcl.md](s7dcl.md) when creating or fixing SCL.
 
 ## Preconditions
 
 1. TIA Portal is running with the target project open (or open it with `tia_projects_open`).
-2. PlcAutomation MCP is reachable at `http://localhost:6280/mcp`. Ports 6281 and 6282 are the REST APIs and have no `/mcp` route. Pass `tiaVersion` `20` or `21` on each TIA tool call. PLCSIM Advanced is a separate MCP at `http://localhost:6283/mcp` (instances and process start/stop/restart). Do not start PLCSIM via TIA REST.
-3. Every file tool needs an **absolute** `directory` on the machine that runs TIA Portal and the REST API. The API writes/reads files **directly in that folder**. It never appends project, PLC, or kind (`Blocks` / `UDTs` / `TagTables`) names — the skill builds those.
+2. MCP server **`TiaPortal`** at `http://localhost:6280/mcp` (`tia_*`). Pass `tiaVersion` `20` or `21` on every TIA tool call. Ports 6281 and 6282 are REST sidecars (no `/mcp`); TiaMCP starts them if they are down.
+3. MCP server **`PlcSimAdvanced`** at `http://localhost:6283/mcp` (`plcsim_*`) when you need simulation. Do **not** start or manage PLCSIM via TIA REST (`PlcSimEnabled=false` → 501). For TCP/IP Single Adapter, call `plcsim_adapters_list` (`ipv4Subnet` = target CIDR) and use `InSubnet[].Assignment` (`NetInterfaceName` / `NetInterfaceIndex` on create/put, `PcInterfaceName` on `tia_plc_online_download_simulation`). The three workspace workflows below do not need PlcSim.
+4. Every file tool needs an **absolute** `directory` on the machine that runs TIA Portal and the REST API. The API writes/reads files **directly in that folder**. It never appends project, PLC, or kind (`Blocks` / `UDTs` / `TagTables`) names — the skill builds those.
 
-If any MCP call fails with connection errors, stop and tell the user to start TiaREST/TiaMCP. Do not invent TIA content.
+If a **TiaPortal** call fails with a connection error, stop and tell the user to start **TiaMCP** (`PlcAutomation_Tool_TiaMCP`; it starts REST). If a **PlcSimAdvanced** call fails, tell them to start **PlcSimMCP** (`PlcAutomation_Tool_PlcSimMCP`). Do not invent TIA content.
 
 ## Session bootstrap (every workflow)
 
@@ -59,7 +60,7 @@ Kinds live in **separate** trees under the PLC. TIA folders stay under the kind 
 
 Objects at the PLC root (empty TIA `path`) sit directly in the kind folder, e.g. `…\Blocks\<Name>.s7dcl`.
 
-Build paths with `Safe(name)` = replace invalid filename characters with `_`.
+Build folder segments with `Safe(name)` — same rule as `safe_segment()` in `scripts/catalog_lib.py`: replace `<>:"/\|?*` and control characters with `_`, then strip trailing spaces and dots. Apply it to `projectName`, `plcName`, and each TIA `path` folder. **File stems stay the TIA object name** (REST writes `<Name>.s7dcl` / `.xml` unsanitized). Pass the original TIA `path` array to MCP; only the filesystem folders are `Safe`.
 
 ```
 PlcRoot        = Join(workspace, Safe(projectName), Safe(plcName))
@@ -224,7 +225,12 @@ Map a relative file to an element: under `<projectName>\<PlcName>\Blocks|UDTs|Ta
 
 ## Helper scripts (use these — do not hand-edit the catalog)
 
-Location: `scripts/` next to this skill (`update_catalog.py`, `compare_sync.py`, `apply_conflict_choices.py`, `merge_element.py`, `catalog_lib.py`). Stdlib only (+ `git` / optional `code` on PATH). Run with `python` or `python3` from any cwd; pass absolute paths.
+Python helpers (stdlib + `git` / optional `code` on PATH). `skill://` is text only — run the **files on disk**. Resolve `scripts/` in this order:
+
+1. Repo / OpenCode: `.opencode/skills/tia-plc-workspace/scripts/` next to this `SKILL.md`
+2. Installed Tools: `<InstallDir>\TiaMCP\skills\tia-plc-workspace\scripts\` (default `C:\Program Files\PlcAutomation_Tools\TiaMCP\skills\tia-plc-workspace\scripts`)
+
+Run with `python` or `python3` from any cwd; pass **absolute** paths to the `.py` file and to JSON/workspace arguments (`update_catalog.py`, `compare_sync.py`, `apply_conflict_choices.py`, `merge_element.py`, `catalog_lib.py`).
 
 Save MCP tool results as JSON files first (full `McpApiResponse` or bare `Data` is fine).
 
@@ -456,7 +462,7 @@ When `ErrorCount` is 0, summarize what changed and whether TIA still has unsaved
 ## Rules
 
 - Always pass `processId`, `projectName`, `deviceName`, `deviceItemName` from list tools. Do not guess names.
-- Always build `directory` yourself (`KindRoot` / `KindDir` with `Blocks`, `UDTs`, or `TagTables`). Never expect the API to add project, PLC, or kind folders.
+- Always build `directory` yourself (`KindRoot` / `KindDir` with `Safe()` folders). Never expect the API to add project, PLC, or kind folders. MCP `path` stays the unsanitized TIA array.
 - Prefer file tools over `tia_plc_blocks_get` / `put` (content in the prompt) except for tiny patches.
 - Do not delete local files that TIA skipped (know-how). Git should keep the last exported copy if it exists; do not treat skip as delete.
 - Do not move UDTs: existing UDTs stay in their TIA folder even if `path` differs.

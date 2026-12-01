@@ -2,6 +2,8 @@
 
 All successful payloads are `McpApiResponse`: `StatusCode`, `IsSuccess`, optional `Error`, `Data`.
 
+OpenCode/Cursor MCP servers: **`TiaPortal`** = `http://localhost:6280/mcp` (`tia_*`, pass `tiaVersion` `20` or `21`). **`PlcSimAdvanced`** = `http://localhost:6283/mcp` (`plcsim_*`, no `tiaVersion`). Ports 6281/6282 are REST sidecars and have no `/mcp` route.
+
 ## Project
 
 | Tool | Role |
@@ -36,19 +38,19 @@ Workflow sync: use skill `scripts/compare_sync.py` (list JSON + catalog + git), 
 
 ## Files — `directory` + `path` (no composition)
 
-PLC file tools write/read **directly in `directory`**. They never append `<projectName>\<PlcName>` or kind folders. The skill builds that layout:
+PLC file tools write/read **directly in `directory`**. They never append `<projectName>\<PlcName>` or kind folders. The skill builds that layout (`Safe()` on folder segments only; see SKILL.md):
 
 ```
-PlcRoot        = <workspace>\<projectName>\<PlcName>
+PlcRoot        = <workspace>\<Safe(projectName)>\<Safe(PlcName)>
 BlocksRoot     = PlcRoot\Blocks
 UdtsRoot       = PlcRoot\UDTs
 TagTablesRoot  = PlcRoot\TagTables
-KindDir(kind,p)= KindRoot\<TIA folder…>     // p empty → KindRoot
+KindDir(kind,p)= KindRoot\<Safe(TIA folder)…>     // p empty → KindRoot
 ```
 
 **Export** (`*_get_file`, `*_get_dir`, `*_get_file_list`): REST **POST**, all fields in the JSON **body** (incl. `processId`, `projectName`, `deviceName`, `deviceItemName`, `directory`, …). URL is only the route path.
 
-**Import** (`*_put_file`, `*_put_dir`, `*_put_file_list`): REST **PUT**; session/PLC identity and element name stay in the query; `directory` / `path` / options in the body (unchanged).
+**Import** (`*_put_file`, `*_put_dir`, `*_put_file_list`): REST **PUT**; session/PLC identity and element name stay in the query; `directory` / `path` / options in the body (unchanged). MCP `path` is the original TIA folder array, not `Safe()`.
 
 | Kind | Parameters |
 |---|---|
@@ -135,7 +137,7 @@ Any element failure → `IsSuccess` false, `StatusCode` 400, `Data` still comple
 
 ## PLCSIM Advanced
 
-Standalone MCP `PlcSimAdvanced` at `http://localhost:6283/mcp`. Independent of TIA V20/V21 and **not** hosted by TIA REST (`PlcSimEnabled=false`). The PlcSim MCP holds `IInstance` so the simulation stays alive. API version is **not** `tiaVersion`: `PlcSimMcp:ApiVersion` (`8.0`, `7.0`, … or `auto`). Listening on 6283 does not start Runtime Manager; instance tools or `plcsim_processes_start` do.
+Standalone MCP **`PlcSimAdvanced`** at `http://localhost:6283/mcp`. Independent of TIA V20/V21. **Do not** call TIA REST `/api/plcsim/*` (`PlcSimEnabled=false` → HTTP 501). The PlcSim MCP holds `IInstance` so the simulation stays alive. API version is **not** `tiaVersion`: `PlcSimMcp:ApiVersion` (`8.0`, `7.0`, … or `auto`). Listening on 6283 does not start Runtime Manager; instance tools or `plcsim_processes_start` do.
 
 | Tool | Role |
 |---|---|
@@ -147,6 +149,6 @@ Standalone MCP `PlcSimAdvanced` at `http://localhost:6283/mcp`. Independent of T
 | `plcsim_processes_list` | OS processes: Runtime Manager, Control Panel, instance workers |
 | `plcsim_processes_start` | Start `runtimeManager`, `controlPanel`, or `all` (never Portal/REST) |
 | `plcsim_processes_stop` | Stop by kind and/or PID; refuses non-PLCSIM processes |
-| `plcsim_processes_restart` | Stop then start a kind |
+| `plcsim_processes_restart` | Stop then start a kind; `runtimeManager`/`all` also recycles this MCP process (wait `WaitSecondsBeforeNextCall`) |
 
-For TCP/IP Single Adapter: `plcsim_adapters_list` (`ipv4Subnet` = target CIDR) → unique `InSubnet[].Assignment` → `netInterfaceName` / `netInterfaceIndex` on create/put, `pcInterfaceName` on `tia_plc_online_download_simulation`. CPU address in TIA must match the instance IP before that download.
+For TCP/IP Single Adapter: `plcsim_adapters_list` (`ipv4Subnet` = target CIDR) → unique `InSubnet[].Assignment` → `netInterfaceName` / `netInterfaceIndex` on create/put, `pcInterfaceName` on `tia_plc_online_download_simulation`. CPU address in TIA must match the instance IP before that download. Workspace workflows (Abbild / Sync / compile) do not need these tools.

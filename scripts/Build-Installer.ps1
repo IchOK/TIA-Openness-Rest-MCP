@@ -3,7 +3,7 @@
 # Layout after installation: <InstallDir>\TiaREST\runtimes\v20|v21, <InstallDir>\TiaMCP, <InstallDir>\PlcSimMCP.
 # Requires Inno Setup 6 (winget install JRSoftware.InnoSetup).
 param(
-  [string] $Version = "1.5.0",
+  [string] $Version = "1.5.1",
   [string] $IsccPath
 )
 
