@@ -1,4 +1,4 @@
-# TiaOpenness MCP tools (PLC workspace)
+# PlcAutomation MCP tools (PLC workspace)
 
 All successful payloads are `McpApiResponse`: `StatusCode`, `IsSuccess`, optional `Error`, `Data`.
 
@@ -132,3 +132,21 @@ Any element failure → `IsSuccess` false, `StatusCode` 400, `Data` still comple
 `tia_plc_blocks_get` / `put` and UDT equivalents return/accept `Content`, `Format`, `MultiLingualText`. Use files when a workspace exists.
 
 `tia_plc_blocks_patch` only changes DB start values (`Member` + `Value`).
+
+## PLCSIM Advanced
+
+Standalone MCP `PlcSimAdvanced` at `http://localhost:6283/mcp`. Independent of TIA V20/V21 and **not** hosted by TIA REST (`PlcSimEnabled=false`). The PlcSim MCP holds `IInstance` so the simulation stays alive. API version is **not** `tiaVersion`: `PlcSimMcp:ApiVersion` (`8.0`, `7.0`, … or `auto`). Listening on 6283 does not start Runtime Manager; instance tools or `plcsim_processes_start` do.
+
+| Tool | Role |
+|---|---|
+| `plcsim_adapters_list` | PC Ethernet adapters with **own** IPv4 only, PLCSIM match, `Assignment` (`NetInterfaceIndex` / `NetInterfaceName` / `PcInterfaceName`). Optional `ipv4Subnet` CIDR fills `InSubnet` |
+| `plcsim_instances_list` | Runtime status, installed API folders, PC adapters (`NetInterfaces` with OS `Ipv4`), instances |
+| `plcsim_instances_create` | Register + hold; default PowerOn then Stop; optional `ipAddress`, `networkMode`, `netInterfaceName` |
+| `plcsim_instances_put` | Change IP, power, `operatingState` (`Run`/`Stop`/`Off`), CPU type, network |
+| `plcsim_instances_delete` | PowerOff + unregister |
+| `plcsim_processes_list` | OS processes: Runtime Manager, Control Panel, instance workers |
+| `plcsim_processes_start` | Start `runtimeManager`, `controlPanel`, or `all` (never Portal/REST) |
+| `plcsim_processes_stop` | Stop by kind and/or PID; refuses non-PLCSIM processes |
+| `plcsim_processes_restart` | Stop then start a kind |
+
+For TCP/IP Single Adapter: `plcsim_adapters_list` (`ipv4Subnet` = target CIDR) → unique `InSubnet[].Assignment` → `netInterfaceName` / `netInterfaceIndex` on create/put, `pcInterfaceName` on `tia_plc_online_download_simulation`. CPU address in TIA must match the instance IP before that download.

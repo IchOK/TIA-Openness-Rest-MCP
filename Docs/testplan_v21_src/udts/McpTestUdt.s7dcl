@@ -1,0 +1,6 @@
+TYPE
+    McpTestUdt : STRUCT
+        xFlag : Bool;
+        iValue : Int;
+    END_STRUCT;
+END_TYPE

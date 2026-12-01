@@ -1,7 +1,13 @@
 {
   "mcpServers": {
-    "TiaOpenness": {
-      "url": "http://localhost:6281/mcp",
+    "TiaPortal": {
+      "url": "http://localhost:6280/mcp",
+      "headers": {
+        "X-API-Key": "TiaOpennessDefaultToken"
+      }
+    },
+    "PlcSimAdvanced": {
+      "url": "http://localhost:6283/mcp",
       "headers": {
         "X-API-Key": "TiaOpennessDefaultToken"
       }

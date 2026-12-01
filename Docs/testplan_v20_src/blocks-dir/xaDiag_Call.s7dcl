@@ -1,0 +1,45 @@
+﻿{
+    S7_Optimized := "TRUE";
+    S7_PreferredLanguage := "FBD";
+    S7_Version := "0.1"
+}
+FUNCTION "xaDiag_Call" : Void
+    VAR_INPUT 
+        IxStartDiag : Bool;
+    END_VAR
+
+    {
+        S7_Language := "FBD";
+        S7_NetworkTitle := "MLC_4sA"
+    }
+    NETWORK
+        RUNG
+            "taArea_Group"(
+                IszBMK := WSTRING#'Diag', 
+                IszComment := WSTRING#'System Diagnose', 
+                IQstFromMaster := "aRoot".stArea, 
+                IQstFromSlaves := "aDiag".stArea, 
+                IQstHmi := "aDiag_HMI".stArea, 
+                IQstIL_Bus := "aDiag_IL".stArea, 
+                IQstIL_Bypass := "aDiag_IL".stArea_Bypass, 
+                IQstMode := "aDiag".stMode, 
+                IQstMsgColl := "aDiag".stMsgColl, 
+                QdwEventState => "aDiag_HMI".dwEventState
+            )
+        END_RUNG
+    END_NETWORK
+    { S7_Language := "FBD" }
+    NETWORK
+        RUNG
+            "PN1_Diag"(
+                IxStartDiag := #IxStartDiag, 
+                IiIOSystemHwId :=  , 
+                IQastMsgBus := "aDiag_Msg".stPN1_Diag, 
+                IQstArea := "aDiag".stArea, 
+                QxError =>  , 
+                QwStatus =>  , 
+                QwStatusID =>  
+            )
+        END_RUNG
+    END_NETWORK
+END_FUNCTION

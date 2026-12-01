@@ -1,0 +1,178 @@
+#Version: 2.0
+
+SimpleTags:
+  tvDummy_SszUnit:
+    DataType: String
+    Address: 0001:TS:8A0E00FC.7B5A414B.A::5
+    Connection: Conn_PLC_LIB
+    ControllerDataType: S7PTransWStringType
+    AcquisitionCycle: T1s
+    AccessMode: SymbolicAccess
+    PlcTag: tvDummy.SszUnit
+    MaxLength: 5
+  tvDummy_SszBMK:
+    DataType: String
+    Address: 0001:TS:8A0E00FC.3A9CA2B7.B::30
+    Connection: Conn_PLC_LIB
+    ControllerDataType: S7PTransWStringType
+    AcquisitionCycle: T1s
+    AccessMode: SymbolicAccess
+    PlcTag: tvDummy.SszBMK
+    MaxLength: 30
+  tvDummy_SszComment:
+    DataType: String
+    Address: 0001:TS:8A0E00FC.4714296.C::45
+    Connection: Conn_PLC_LIB
+    ControllerDataType: S7PTransWStringType
+    AcquisitionCycle: T1s
+    AccessMode: SymbolicAccess
+    PlcTag: tvDummy.SszComment
+    MaxLength: 45
+  tvDummy_SszFormat:
+    DataType: String
+    Address: 0001:TS:8A0E00FC.FAB3DB46.D::8
+    Connection: Conn_PLC_LIB
+    ControllerDataType: S7PTransWStringType
+    AcquisitionCycle: T1s
+    AccessMode: SymbolicAccess
+    PlcTag: tvDummy.SszFormat
+    MaxLength: 8
+  tvDummy_SiState:
+    DataType: UInt
+    Address: 0001:TS:8A0E00FC.11F2BCB3.E
+    Connection: Conn_PLC_LIB
+    ControllerDataType: S7PTransUint16Type
+    AcquisitionCycle: T1s
+    AccessMode: SymbolicAccess
+    PlcTag: tvDummy.SiState
+    MaxLength: 2
+  tvDummy_SrValue:
+    DataType: Real
+    Address: 0001:TS:8A0E00FC.1C4A62F9.F
+    Connection: Conn_PLC_LIB
+    ControllerDataType: S7PTransReal32Type
+    AcquisitionCycle: T1s
+    AccessMode: SymbolicAccess
+    PlcTag: tvDummy.SrValue
+    MaxLength: 4
+  tvDummy_SuiIndex:
+    DataType: UInt
+    Address: 0001:TS:8A0E00FC.6F599953.10
+    Connection: Conn_PLC_LIB
+    ControllerDataType: S7PTransUint16Type
+    AcquisitionCycle: T1s
+    AccessMode: SymbolicAccess
+    PlcTag: tvDummy.SuiIndex
+    MaxLength: 2
+  tvDummy_SdwEventState:
+    DataType: DWord
+    Address: 0001:TS:8A0E00FC.1EBB7285.11
+    Connection: Conn_PLC_LIB
+    ControllerDataType: S7PTransBitset32Type
+    AcquisitionCycle: T1s
+    AccessMode: SymbolicAccess
+    PlcTag: tvDummy.SdwEventState
+    MaxLength: 4
+StructureTags:
+  tvDummy_SstModeHmi:
+    DataType: Struct
+    StructureType: PLC_LIB_tbMode_Hmi_T
+    PlcTag: tvDummy.SstModeHmi
+    .iOper:
+      Address: 0001:TS:8A0E00FC.F9318337.12.9
+      Connection: Conn_PLC_LIB
+      ControllerDataType: S7PTransByteType
+      AcquisitionCycle: T1s
+      DataType: USInt
+      MaxLength: 1
+    .iSignal:
+      Address: 0001:TS:8A0E00FC.CBDB0962.12.A
+      Connection: Conn_PLC_LIB
+      ControllerDataType: S7PTransByteType
+      AcquisitionCycle: T1s
+      DataType: USInt
+      MaxLength: 1
+    .iCheck:
+      Address: 0001:TS:8A0E00FC.D80C4790.12.B
+      Connection: Conn_PLC_LIB
+      ControllerDataType: S7PTransByteType
+      AcquisitionCycle: T1s
+      DataType: USInt
+      MaxLength: 1
+    .iExtern:
+      Address: 0001:TS:8A0E00FC.7A471AD5.12.C
+      Connection: Conn_PLC_LIB
+      ControllerDataType: S7PTransByteType
+      AcquisitionCycle: T1s
+      DataType: USInt
+      MaxLength: 1
+  tvDummy_SstSM:
+    DataType: Struct
+    StructureType: PLC_LIB_tqStateMachine_Hmi_T
+    PlcTag: tvDummy.SstSM
+    .iState:
+      Address: 0001:TS:8A0E00FC.611399C7.14.B
+      Connection: Conn_PLC_LIB
+      ControllerDataType: S7PTransUint16Type
+      AcquisitionCycle: T1s
+      DataType: UInt
+    .stButton:
+      DataType: DTStruct
+      Address: 0001:TS:8A0E00FC.DF2DB491.14.A
+      Connection: Conn_PLC_LIB
+      ControllerDataType: 2147483647
+      AcquisitionCycle: T1s
+      .iStart:
+        Address: 0001:TS:8A0E00FC.A49DB0.14.A.1B
+        Connection: Conn_PLC_LIB
+        ControllerDataType: S7PTransUint16Type
+        AcquisitionCycle: T1s
+        DataType: UInt
+      .iHold:
+        Address: 0001:TS:8A0E00FC.A6D2CA43.14.A.1C
+        Connection: Conn_PLC_LIB
+        ControllerDataType: S7PTransUint16Type
+        AcquisitionCycle: T1s
+        DataType: UInt
+      .iRestart:
+        Address: 0001:TS:8A0E00FC.A2A9FBCB.14.A.1D
+        Connection: Conn_PLC_LIB
+        ControllerDataType: S7PTransUint16Type
+        AcquisitionCycle: T1s
+        DataType: UInt
+      .iPause:
+        Address: 0001:TS:8A0E00FC.99BDC8D8.14.A.1E
+        Connection: Conn_PLC_LIB
+        ControllerDataType: S7PTransUint16Type
+        AcquisitionCycle: T1s
+        DataType: UInt
+      .iResume:
+        Address: 0001:TS:8A0E00FC.8286BE37.14.A.1F
+        Connection: Conn_PLC_LIB
+        ControllerDataType: S7PTransUint16Type
+        AcquisitionCycle: T1s
+        DataType: UInt
+      .iStopp:
+        Address: 0001:TS:8A0E00FC.20466381.14.A.20
+        Connection: Conn_PLC_LIB
+        ControllerDataType: S7PTransUint16Type
+        AcquisitionCycle: T1s
+        DataType: UInt
+      .iAbort:
+        Address: 0001:TS:8A0E00FC.FAD95720.14.A.21
+        Connection: Conn_PLC_LIB
+        ControllerDataType: S7PTransUint16Type
+        AcquisitionCycle: T1s
+        DataType: UInt
+      .iFinalize:
+        Address: 0001:TS:8A0E00FC.DDF4427C.14.A.22
+        Connection: Conn_PLC_LIB
+        ControllerDataType: S7PTransUint16Type
+        AcquisitionCycle: T1s
+        DataType: UInt
+      .iInterlock:
+        Address: 0001:TS:8A0E00FC.6F5D0F55.14.A.23
+        Connection: Conn_PLC_LIB
+        ControllerDataType: S7PTransUint16Type
+        AcquisitionCycle: T1s
+        DataType: UInt

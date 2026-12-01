@@ -1,0 +1,466 @@
+#Version: 2.0
+
+TextLibraries:
+  MyTextLibrary:
+    Type: Text
+    Languages:
+    - de-DE
+    DefaultLanguage: de-DE
+    Entries:
+      Text_0:
+        Text:
+        - ''
+      Text_1:
+        Text:
+        - |-
+          Meldung
+          Alle
+      Text_2:
+        Text:
+        - |-
+          Meldung
+          Alarme
+      Text_3:
+        Text:
+        - |-
+          Meldung
+          Betrieb
+      Text_4:
+        Text:
+        - |-
+          Meldung
+          Info
+      Text_5:
+        Text:
+        - |-
+          Meldung
+          Warnung
+      Text_6:
+        Text:
+        - |-
+          Archiv
+          Betrieb
+      Text_7:
+        Text:
+        - |-
+          Archiv
+          Info
+      Text_8:
+        Text:
+        - |-
+          Archiv
+          Warnung
+      Text_9:
+        Text:
+        - |-
+          Archiv
+          Alarme
+      Text_10:
+        Text:
+        - |-
+          Archiv
+          Alle
+      Text_11:
+        Text:
+        - |-
+          System
+          Param
+      Text_12:
+        Text:
+        - |-
+          Datum
+          Uhrzeit
+      Text_13:
+        Text:
+        - |-
+          PLC
+          Diag
+      Text_14:
+        Text:
+        - |-
+          PLC
+          Status
+      Text_15:
+        Text:
+        - |-
+          HW
+          Diag
+      Text_16:
+        Text:
+        - Anlage
+      Text_17:
+        Text:
+        - Teilanalge 2
+      Text_18:
+        Text:
+        - Teilanlage 1
+      Text_19:
+        Text:
+        - Meldungen
+      Text_20:
+        Text:
+        - ''
+      Text_21:
+        Text:
+        - Teilanlage 3
+      Text_22:
+        Text:
+        - System
+      Text_23:
+        Text:
+        - Prozess
+      Text_24:
+        Text:
+        - Sub1
+      Text_25:
+        Text:
+        - Sub2
+      Text_26:
+        Text:
+        - Prozess
+      Text_27:
+        Text:
+        - Sub1
+      Text_28:
+        Text:
+        - Sub2
+      Text_29:
+        Text:
+        - Prozess
+      Text_30:
+        Text:
+        - Sub1
+      Text_31:
+        Text:
+        - Sub2
+      Text_32:
+        Text:
+        - Prozess
+      Text_33:
+        Text:
+        - Sub1
+      Text_34:
+        Text:
+        - Sub2
+      Text_35:
+        Text:
+        - Aktuell
+      Text_36:
+        Text:
+        - Archiv
+      Text_37:
+        Text:
+        - System
+      Text_38:
+        Text:
+        - Info
+      Text_39:
+        Text:
+        - Support
+      Text_40:
+        Text:
+        - Benutzer
+      Text_41:
+        Text:
+        - Diagnose
+      Text_42:
+        Text:
+        - Setup
+      Text_43:
+        Text:
+        - Bedienung
+      Text_44:
+        Text:
+        - ''
+      Text_45:
+        Text:
+        - Parameter
+      Text_46:
+        Text:
+        - Datum Uhrzeit
+      Text_47:
+        Text:
+        - PLC
+      Text_48:
+        Text:
+        - Betrieb
+      Text_49:
+        Text:
+        - Infos
+      Text_50:
+        Text:
+        - Warnungen
+      Text_51:
+        Text:
+        - Alarme
+      Text_52:
+        Text:
+        - Alle
+      Text_53:
+        Text:
+        - Betrieb
+      Text_54:
+        Text:
+        - Infos
+      Text_55:
+        Text:
+        - Warnungen
+      Text_56:
+        Text:
+        - Alarme
+      Text_57:
+        Text:
+        - Alle
+      Text_58:
+        Text:
+        - PLC Status
+      Text_59:
+        Text:
+        - Hardware
+      Text_60:
+        Text:
+        - ''
+      Text_61:
+        Text:
+        - Teil 1
+      Text_62:
+        Text:
+        - Teil 2
+      Text_63:
+        Text:
+        - Teil 3
+      Text_64:
+        Text:
+        - Startbild
+      Text_65:
+        Text:
+        - ''
+      Text_66:
+        Text:
+        - Teil 1
+      Text_67:
+        Text:
+        - Sub1.1
+      Text_68:
+        Text:
+        - Sub0.1
+      Text_69:
+        Text:
+        - Sub0.2
+      Text_70:
+        Text:
+        - |-
+          Meld
+          Aktuell
+      Text_71:
+        Text:
+        - |-
+          Meld
+          Archiv
+      Text_72:
+        Text:
+        - |-
+          Meld
+          System
+      Text_73:
+        Text:
+        - Support
+      Text_74:
+        Text:
+        - Sub1.2
+      Text_75:
+        Text:
+        - Teil 2
+      Text_76:
+        Text:
+        - Sub2.1
+      Text_77:
+        Text:
+        - Sub2.2
+      Text_78:
+        Text:
+        - Teil 3
+      Text_79:
+        Text:
+        - Sub3.1
+      Text_80:
+        Text:
+        - Sub3.2
+      Text_81:
+        Text:
+        - |-
+          HMI
+          Info
+      Text_82:
+        Text:
+        - Setup
+      Text_83:
+        Text:
+        - Diagnose
+      Text_84:
+        Text:
+        - Benutzer
+      Text_85:
+        Text:
+        - |-
+          Meld
+          Bedienung
+      Text_86:
+        Text:
+        - Loop
+      Text_87:
+        Text:
+        - Data
+      Text_88:
+        Text:
+        - Info
+      Text_89:
+        Text:
+        - Warnung
+      Text_90:
+        Text:
+        - Fehler
+      Text_91:
+        Text:
+        - Kritisch
+      Text_92:
+        Text:
+        - UNDEF
+      Text_93:
+        Text:
+        - Aus
+      Text_94:
+        Text:
+        - HMI -> PLC
+      Text_95:
+        Text:
+        - Inaktiv
+      Text_96:
+        Text:
+        - Aufstarten
+      Text_97:
+        Text:
+        - Betrieb auf Zeit
+      Text_98:
+        Text:
+        - Betrieb auf Menge
+      Text_99:
+        Text:
+        - Nachlauf
+      Text_100:
+        Text:
+        - Ende
+      Text_101:
+        Text:
+        - UNDEF
+      Text_102:
+        Text:
+        - Zeit
+      Text_103:
+        Text:
+        - Menge
+      Text_104:
+        Text:
+        - UNDEF
+      Text_105:
+        Text:
+        - Motorschutzschalter hat ausgelöst
+      Text_106:
+        Text:
+        - Leermeldung
+      Text_107:
+        Text:
+        - Motorfehler
+      Text_108:
+        Text:
+        - Ventilfehler
+      Text_109:
+        Text:
+        - Handbetrieb
+      Text_110:
+        Text:
+        - Niveau nicht ok
+      Text_111:
+        Text:
+        - Bereichstatus
+      Text_112:
+        Text:
+        - Gesperrt durch Bediener
+      Text_113:
+        Text:
+        - Mannloch Offen
+      Text_114:
+        Text:
+        - Sensorfehler
+      Text_115:
+        Text:
+        - Maximalzeit wurde überschritten
+      Text_116:
+        Text:
+        - Koppelfehler
+      Text_117:
+        Text:
+        - kein Rezept gewählt
+      Text_118:
+        Text:
+        - Linie ist belegt
+      Text_119:
+        Text:
+        - Minimaler Durchfluss
+      Text_120:
+        Text:
+        - Unit nicht im richtigen Status
+      Text_121:
+        Text:
+        - Thermistor hat ausgelöst
+      Text_122:
+        Text:
+        - Leitsungsschutzschalter ausgelöst
+      Text_123:
+        Text:
+        - Quelle nicht bereit
+      Text_124:
+        Text:
+        - Ziel nicht bereit
+      Text_125:
+        Text:
+        - Externer Erzeuger hat Störung
+      Text_126:
+        Text:
+        - Kein Modus gewählt
+      Text_127:
+        Text:
+        - Andere Funktion aktiv
+      Text_128:
+        Text:
+        - IL UNDEFINED
+      Text_129:
+        Text:
+        - ''
+      Text_130:
+        Text:
+        - Durch den Benutzer gesperrt
+      Text_131:
+        Text:
+        - Notaus Ausgelöst
+      Text_132:
+        Text:
+        - Konfigurationsfehler
+      Text_133:
+        Text:
+        - Externe Feigabe fehlt
+      Text_134:
+        Text:
+        - MES Kommunikationsfehler
+      Text_135:
+        Text:
+        - Rezept fehlerhaft
+      Text_136:
+        Text:
+        - Fehler in der Liste
+      Text_137:
+        Text:
+        - CIP ist aktiv
+      Text_138:
+        Text:
+        - ''

@@ -1,0 +1,692 @@
+#Version: 2.0
+
+TextListContainers:
+  DeviceTextList:
+    ResourceListType: TextList
+    ResourceLists:
+      tvNavi_Level3_ButtonText:
+        Entries:
+          Text_list_entry_0:
+            IsDefaultEntry: True
+            Text: MyTextLibrary.Text_0
+          Text_list_entry_1:
+            Value: 30000
+            FromValue: 30000
+            ToValue: 30000
+            Text: MyTextLibrary.Text_1
+          Text_list_entry_2:
+            Value: 30001
+            FromValue: 30001
+            ToValue: 30001
+            Text: MyTextLibrary.Text_2
+          Text_list_entry_3:
+            Value: 30004
+            FromValue: 30004
+            ToValue: 30004
+            Text: MyTextLibrary.Text_3
+          Text_list_entry_4:
+            Value: 30003
+            FromValue: 30003
+            ToValue: 30003
+            Text: MyTextLibrary.Text_4
+          Text_list_entry_5:
+            Value: 30002
+            FromValue: 30002
+            ToValue: 30002
+            Text: MyTextLibrary.Text_5
+          Text_list_entry_6:
+            Value: 30014
+            FromValue: 30014
+            ToValue: 30014
+            Text: MyTextLibrary.Text_6
+          Text_list_entry_7:
+            Value: 30013
+            FromValue: 30013
+            ToValue: 30013
+            Text: MyTextLibrary.Text_7
+          Text_list_entry_8:
+            Value: 30012
+            FromValue: 30012
+            ToValue: 30012
+            Text: MyTextLibrary.Text_8
+          Text_list_entry_9:
+            Value: 30011
+            FromValue: 30011
+            ToValue: 30011
+            Text: MyTextLibrary.Text_9
+          Text_list_entry_10:
+            Value: 30010
+            FromValue: 30010
+            ToValue: 30010
+            Text: MyTextLibrary.Text_10
+          Text_list_entry_11:
+            Value: 31041
+            FromValue: 31041
+            ToValue: 31041
+            Text: MyTextLibrary.Text_11
+          Text_list_entry_12:
+            Value: 31040
+            FromValue: 31040
+            ToValue: 31040
+            Text: MyTextLibrary.Text_12
+          Text_list_entry_13:
+            Value: 31030
+            FromValue: 31030
+            ToValue: 31030
+            Text: MyTextLibrary.Text_13
+          Text_list_entry_14:
+            Value: 31031
+            FromValue: 31031
+            ToValue: 31031
+            Text: MyTextLibrary.Text_14
+          Text_list_entry_15:
+            Value: 31032
+            FromValue: 31032
+            ToValue: 31032
+            Text: MyTextLibrary.Text_15
+      tvNavi_Level1_PicName:
+        Entries:
+          Text_list_entry_0:
+            Value: 1000
+            FromValue: 1000
+            ToValue: 1000
+            Text: MyTextLibrary.Text_16
+          Text_list_entry_1:
+            Value: 3000
+            FromValue: 3000
+            ToValue: 3000
+            Text: MyTextLibrary.Text_17
+          Text_list_entry_2:
+            Value: 2000
+            FromValue: 2000
+            ToValue: 2000
+            Text: MyTextLibrary.Text_18
+          Text_list_entry_3:
+            Value: 30000
+            FromValue: 30000
+            ToValue: 30000
+            Text: MyTextLibrary.Text_19
+          Text_list_entry_4:
+            IsDefaultEntry: True
+            Text: MyTextLibrary.Text_20
+          Text_list_entry_5:
+            Value: 4000
+            FromValue: 4000
+            ToValue: 4000
+            Text: MyTextLibrary.Text_21
+          Text_list_entry_6:
+            Value: 31000
+            FromValue: 31000
+            ToValue: 31000
+            Text: MyTextLibrary.Text_22
+      tvNavi_Level2_PicName:
+        Entries:
+          Text_list_entry_0:
+            Value: 1000
+            FromValue: 1000
+            ToValue: 1000
+            Text: MyTextLibrary.Text_23
+          Text_list_entry_1:
+            Value: 1010
+            FromValue: 1010
+            ToValue: 1010
+            Text: MyTextLibrary.Text_24
+          Text_list_entry_2:
+            Value: 1020
+            FromValue: 1020
+            ToValue: 1020
+            Text: MyTextLibrary.Text_25
+          Text_list_entry_3:
+            Value: 2000
+            FromValue: 2000
+            ToValue: 2000
+            Text: MyTextLibrary.Text_26
+          Text_list_entry_4:
+            Value: 2020
+            FromValue: 2020
+            ToValue: 2020
+            Text: MyTextLibrary.Text_27
+          Text_list_entry_5:
+            Value: 2040
+            FromValue: 2040
+            ToValue: 2040
+            Text: MyTextLibrary.Text_28
+          Text_list_entry_6:
+            Value: 3000
+            FromValue: 3000
+            ToValue: 3000
+            Text: MyTextLibrary.Text_29
+          Text_list_entry_7:
+            Value: 3020
+            FromValue: 3020
+            ToValue: 3020
+            Text: MyTextLibrary.Text_30
+          Text_list_entry_8:
+            Value: 3040
+            FromValue: 3040
+            ToValue: 3040
+            Text: MyTextLibrary.Text_31
+          Text_list_entry_9:
+            Value: 4000
+            FromValue: 4000
+            ToValue: 4000
+            Text: MyTextLibrary.Text_32
+          Text_list_entry_10:
+            Value: 4020
+            FromValue: 4020
+            ToValue: 4020
+            Text: MyTextLibrary.Text_33
+          Text_list_entry_11:
+            Value: 4040
+            FromValue: 4040
+            ToValue: 4040
+            Text: MyTextLibrary.Text_34
+          Text_list_entry_12:
+            Value: 30000
+            FromValue: 30000
+            ToValue: 30000
+            Text: MyTextLibrary.Text_35
+          Text_list_entry_13:
+            Value: 30010
+            FromValue: 30010
+            ToValue: 30010
+            Text: MyTextLibrary.Text_36
+          Text_list_entry_14:
+            Value: 30020
+            FromValue: 30020
+            ToValue: 30020
+            Text: MyTextLibrary.Text_37
+          Text_list_entry_15:
+            Value: 31000
+            FromValue: 31000
+            ToValue: 31000
+            Text: MyTextLibrary.Text_38
+          Text_list_entry_16:
+            Value: 31010
+            FromValue: 31010
+            ToValue: 31010
+            Text: MyTextLibrary.Text_39
+          Text_list_entry_17:
+            Value: 31020
+            FromValue: 31020
+            ToValue: 31020
+            Text: MyTextLibrary.Text_40
+          Text_list_entry_18:
+            Value: 31030
+            FromValue: 31030
+            ToValue: 31030
+            Text: MyTextLibrary.Text_41
+          Text_list_entry_19:
+            Value: 31040
+            FromValue: 31040
+            ToValue: 31040
+            Text: MyTextLibrary.Text_42
+          Text_list_entry_20:
+            Value: 30030
+            FromValue: 30030
+            ToValue: 30030
+            Text: MyTextLibrary.Text_43
+      tvNavi_Level3_PicName:
+        Entries:
+          Text_list_entry_0:
+            IsDefaultEntry: True
+            Text: MyTextLibrary.Text_44
+          Text_list_entry_1:
+            Value: 31041
+            FromValue: 31041
+            ToValue: 31041
+            Text: MyTextLibrary.Text_45
+          Text_list_entry_2:
+            Value: 31040
+            FromValue: 31040
+            ToValue: 31040
+            Text: MyTextLibrary.Text_46
+          Text_list_entry_3:
+            Value: 31030
+            FromValue: 31030
+            ToValue: 31030
+            Text: MyTextLibrary.Text_47
+          Text_list_entry_4:
+            Value: 30014
+            FromValue: 30014
+            ToValue: 30014
+            Text: MyTextLibrary.Text_48
+          Text_list_entry_5:
+            Value: 30013
+            FromValue: 30013
+            ToValue: 30013
+            Text: MyTextLibrary.Text_49
+          Text_list_entry_6:
+            Value: 30012
+            FromValue: 30012
+            ToValue: 30012
+            Text: MyTextLibrary.Text_50
+          Text_list_entry_7:
+            Value: 30011
+            FromValue: 30011
+            ToValue: 30011
+            Text: MyTextLibrary.Text_51
+          Text_list_entry_8:
+            Value: 30010
+            FromValue: 30010
+            ToValue: 30010
+            Text: MyTextLibrary.Text_52
+          Text_list_entry_9:
+            Value: 30004
+            FromValue: 30004
+            ToValue: 30004
+            Text: MyTextLibrary.Text_53
+          Text_list_entry_10:
+            Value: 30003
+            FromValue: 30003
+            ToValue: 30003
+            Text: MyTextLibrary.Text_54
+          Text_list_entry_11:
+            Value: 30002
+            FromValue: 30002
+            ToValue: 30002
+            Text: MyTextLibrary.Text_55
+          Text_list_entry_12:
+            Value: 30001
+            FromValue: 30001
+            ToValue: 30001
+            Text: MyTextLibrary.Text_56
+          Text_list_entry_13:
+            Value: 30000
+            FromValue: 30000
+            ToValue: 30000
+            Text: MyTextLibrary.Text_57
+          Text_list_entry_14:
+            Value: 31031
+            FromValue: 31031
+            ToValue: 31031
+            Text: MyTextLibrary.Text_58
+          Text_list_entry_15:
+            Value: 31032
+            FromValue: 31032
+            ToValue: 31032
+            Text: MyTextLibrary.Text_59
+      tvNavi_Level1_ButtonText:
+        Entries:
+          Text_list_entry_0:
+            IsDefaultEntry: True
+            Text: MyTextLibrary.Text_60
+          Text_list_entry_1:
+            Value: 2000
+            FromValue: 2000
+            ToValue: 2000
+            Text: MyTextLibrary.Text_61
+          Text_list_entry_2:
+            Value: 3000
+            FromValue: 3000
+            ToValue: 3000
+            Text: MyTextLibrary.Text_62
+          Text_list_entry_3:
+            Value: 4000
+            FromValue: 4000
+            ToValue: 4000
+            Text: MyTextLibrary.Text_63
+      tvNavi_Level2_ButtonText:
+        Entries:
+          Text_list_entry_0:
+            Value: 1000
+            FromValue: 1000
+            ToValue: 1000
+            Text: MyTextLibrary.Text_64
+          Text_list_entry_1:
+            IsDefaultEntry: True
+            Text: MyTextLibrary.Text_65
+          Text_list_entry_2:
+            Value: 2000
+            FromValue: 2000
+            ToValue: 2000
+            Text: MyTextLibrary.Text_66
+          Text_list_entry_3:
+            Value: 2020
+            FromValue: 2020
+            ToValue: 2020
+            Text: MyTextLibrary.Text_67
+          Text_list_entry_4:
+            Value: 1010
+            FromValue: 1010
+            ToValue: 1010
+            Text: MyTextLibrary.Text_68
+          Text_list_entry_5:
+            Value: 1020
+            FromValue: 1020
+            ToValue: 1020
+            Text: MyTextLibrary.Text_69
+          Text_list_entry_6:
+            Value: 30000
+            FromValue: 30000
+            ToValue: 30000
+            Text: MyTextLibrary.Text_70
+          Text_list_entry_7:
+            Value: 30010
+            FromValue: 30010
+            ToValue: 30010
+            Text: MyTextLibrary.Text_71
+          Text_list_entry_8:
+            Value: 30020
+            FromValue: 30020
+            ToValue: 30020
+            Text: MyTextLibrary.Text_72
+          Text_list_entry_9:
+            Value: 31010
+            FromValue: 31010
+            ToValue: 31010
+            Text: MyTextLibrary.Text_73
+          Text_list_entry_10:
+            Value: 2040
+            FromValue: 2040
+            ToValue: 2040
+            Text: MyTextLibrary.Text_74
+          Text_list_entry_11:
+            Value: 3000
+            FromValue: 3000
+            ToValue: 3000
+            Text: MyTextLibrary.Text_75
+          Text_list_entry_12:
+            Value: 3020
+            FromValue: 3020
+            ToValue: 3020
+            Text: MyTextLibrary.Text_76
+          Text_list_entry_13:
+            Value: 3040
+            FromValue: 3040
+            ToValue: 3040
+            Text: MyTextLibrary.Text_77
+          Text_list_entry_14:
+            Value: 4000
+            FromValue: 4000
+            ToValue: 4000
+            Text: MyTextLibrary.Text_78
+          Text_list_entry_15:
+            Value: 4020
+            FromValue: 4020
+            ToValue: 4020
+            Text: MyTextLibrary.Text_79
+          Text_list_entry_16:
+            Value: 4040
+            FromValue: 4040
+            ToValue: 4040
+            Text: MyTextLibrary.Text_80
+          Text_list_entry_17:
+            Value: 31000
+            FromValue: 31000
+            ToValue: 31000
+            Text: MyTextLibrary.Text_81
+          Text_list_entry_18:
+            Value: 31040
+            FromValue: 31040
+            ToValue: 31040
+            Text: MyTextLibrary.Text_82
+          Text_list_entry_19:
+            Value: 31030
+            FromValue: 31030
+            ToValue: 31030
+            Text: MyTextLibrary.Text_83
+          Text_list_entry_20:
+            Value: 31020
+            FromValue: 31020
+            ToValue: 31020
+            Text: MyTextLibrary.Text_84
+          Text_list_entry_21:
+            Value: 30030
+            FromValue: 30030
+            ToValue: 30030
+            Text: MyTextLibrary.Text_85
+      tvDebug_Level:
+        Entries:
+          Text_list_entry_0:
+            Value: -2
+            FromValue: -2
+            ToValue: -2
+            Text: MyTextLibrary.Text_86
+          Text_list_entry_1:
+            Value: -1
+            FromValue: -1
+            ToValue: -1
+            Text: MyTextLibrary.Text_87
+          Text_list_entry_2:
+            Text: MyTextLibrary.Text_88
+          Text_list_entry_3:
+            Value: 1
+            FromValue: 1
+            ToValue: 1
+            Text: MyTextLibrary.Text_89
+          Text_list_entry_4:
+            Value: 2
+            FromValue: 2
+            ToValue: 2
+            Text: MyTextLibrary.Text_90
+          Text_list_entry_5:
+            Value: 3
+            FromValue: 3
+            ToValue: 3
+            Text: MyTextLibrary.Text_91
+          Text_list_entry_6:
+            IsDefaultEntry: True
+            Text: MyTextLibrary.Text_92
+      tvPar_TimeSync:
+        Entries:
+          Text_list_entry_0:
+            Text: MyTextLibrary.Text_93
+          Text_list_entry_1:
+            Value: 2
+            FromValue: 2
+            ToValue: 2
+            Text: MyTextLibrary.Text_94
+      pqStandalone_Seq_Steps:
+        Entries:
+          Text_list_entry_0:
+            Text: MyTextLibrary.Text_95
+          Text_list_entry_1:
+            Value: 1
+            FromValue: 1
+            ToValue: 1
+            Text: MyTextLibrary.Text_96
+          Text_list_entry_2:
+            Value: 10
+            FromValue: 10
+            ToValue: 10
+            Text: MyTextLibrary.Text_97
+          Text_list_entry_3:
+            Value: 11
+            FromValue: 11
+            ToValue: 11
+            Text: MyTextLibrary.Text_98
+          Text_list_entry_4:
+            Value: 20
+            FromValue: 20
+            ToValue: 20
+            Text: MyTextLibrary.Text_99
+          Text_list_entry_5:
+            Value: 30
+            FromValue: 30
+            ToValue: 30
+            Text: MyTextLibrary.Text_100
+          Text_list_entry_6:
+            IsDefaultEntry: True
+            Text: MyTextLibrary.Text_101
+      pqStandalone_Seq_Modes:
+        Entries:
+          Text_list_entry_0:
+            Value: 1
+            FromValue: 1
+            ToValue: 1
+            Text: MyTextLibrary.Text_102
+          Text_list_entry_1:
+            Value: 2
+            FromValue: 2
+            ToValue: 2
+            Text: MyTextLibrary.Text_103
+          Text_list_entry_2:
+            IsDefaultEntry: True
+            Text: MyTextLibrary.Text_104
+      pcConditionTexts:
+        Entries:
+          Text_list_entry_0:
+            Value: 1
+            FromValue: 1
+            ToValue: 1
+            Text: MyTextLibrary.Text_105
+          Text_list_entry_1:
+            Value: 2
+            FromValue: 2
+            ToValue: 2
+            Text: MyTextLibrary.Text_106
+          Text_list_entry_2:
+            Value: 3
+            FromValue: 3
+            ToValue: 3
+            Text: MyTextLibrary.Text_107
+          Text_list_entry_3:
+            Value: 4
+            FromValue: 4
+            ToValue: 4
+            Text: MyTextLibrary.Text_108
+          Text_list_entry_4:
+            Value: 5
+            FromValue: 5
+            ToValue: 5
+            Text: MyTextLibrary.Text_109
+          Text_list_entry_5:
+            Value: 6
+            FromValue: 6
+            ToValue: 6
+            Text: MyTextLibrary.Text_110
+          Text_list_entry_6:
+            Value: 7
+            FromValue: 7
+            ToValue: 7
+            Text: MyTextLibrary.Text_111
+          Text_list_entry_7:
+            Value: 8
+            FromValue: 8
+            ToValue: 8
+            Text: MyTextLibrary.Text_112
+          Text_list_entry_8:
+            Value: 9
+            FromValue: 9
+            ToValue: 9
+            Text: MyTextLibrary.Text_113
+          Text_list_entry_9:
+            Value: 10
+            FromValue: 10
+            ToValue: 10
+            Text: MyTextLibrary.Text_114
+          Text_list_entry_10:
+            Value: 11
+            FromValue: 11
+            ToValue: 11
+            Text: MyTextLibrary.Text_115
+          Text_list_entry_11:
+            Value: 12
+            FromValue: 12
+            ToValue: 12
+            Text: MyTextLibrary.Text_116
+          Text_list_entry_12:
+            Value: 13
+            FromValue: 13
+            ToValue: 13
+            Text: MyTextLibrary.Text_117
+          Text_list_entry_13:
+            Value: 14
+            FromValue: 14
+            ToValue: 14
+            Text: MyTextLibrary.Text_118
+          Text_list_entry_14:
+            Value: 15
+            FromValue: 15
+            ToValue: 15
+            Text: MyTextLibrary.Text_119
+          Text_list_entry_15:
+            Value: 16
+            FromValue: 16
+            ToValue: 16
+            Text: MyTextLibrary.Text_120
+          Text_list_entry_16:
+            Value: 17
+            FromValue: 17
+            ToValue: 17
+            Text: MyTextLibrary.Text_121
+          Text_list_entry_17:
+            Value: 18
+            FromValue: 18
+            ToValue: 18
+            Text: MyTextLibrary.Text_122
+          Text_list_entry_18:
+            Value: 19
+            FromValue: 19
+            ToValue: 19
+            Text: MyTextLibrary.Text_123
+          Text_list_entry_19:
+            Value: 20
+            FromValue: 20
+            ToValue: 20
+            Text: MyTextLibrary.Text_124
+          Text_list_entry_20:
+            Value: 21
+            FromValue: 21
+            ToValue: 21
+            Text: MyTextLibrary.Text_125
+          Text_list_entry_21:
+            Value: 22
+            FromValue: 22
+            ToValue: 22
+            Text: MyTextLibrary.Text_126
+          Text_list_entry_22:
+            Value: 23
+            FromValue: 23
+            ToValue: 23
+            Text: MyTextLibrary.Text_127
+          Text_list_entry_23:
+            IsDefaultEntry: True
+            Text: MyTextLibrary.Text_128
+          Text_list_entry_24:
+            Text: MyTextLibrary.Text_129
+          Text_list_entry_25:
+            Value: 24
+            FromValue: 24
+            ToValue: 24
+            Text: MyTextLibrary.Text_130
+          Text_list_entry_26:
+            Value: 25
+            FromValue: 25
+            ToValue: 25
+            Text: MyTextLibrary.Text_131
+          Text_list_entry_27:
+            Value: 26
+            FromValue: 26
+            ToValue: 26
+            Text: MyTextLibrary.Text_132
+          Text_list_entry_28:
+            Value: 27
+            FromValue: 27
+            ToValue: 27
+            Text: MyTextLibrary.Text_133
+          Text_list_entry_29:
+            Value: 28
+            FromValue: 28
+            ToValue: 28
+            Text: MyTextLibrary.Text_134
+          Text_list_entry_30:
+            Value: 29
+            FromValue: 29
+            ToValue: 29
+            Text: MyTextLibrary.Text_135
+          Text_list_entry_31:
+            Value: 30
+            FromValue: 30
+            ToValue: 30
+            Text: MyTextLibrary.Text_136
+          Text_list_entry_32:
+            Value: 31
+            FromValue: 31
+            ToValue: 31
+            Text: MyTextLibrary.Text_137
+      pcWeightErrorCodes:
+        Entries:
+          Text_list_entry_0:
+            Text: MyTextLibrary.Text_138

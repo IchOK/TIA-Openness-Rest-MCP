@@ -1,6 +1,6 @@
 ---
 name: tia-plc-workspace
-description: Maps, syncs, and compiles Siemens TIA Portal PLC software via the TiaOpenness MCP. Use for Projekt Abbilden (full export + git repo), Projekt Sync (TIA newer vs local changes), creating or editing SCL/LAD functions until they compile, TIA export/import, übersetzen, or compile loops.
+description: Maps, syncs, and compiles Siemens TIA Portal PLC software via the PlcAutomation MCP. Use for Projekt Abbilden (full export + git repo), Projekt Sync (TIA newer vs local changes), creating or editing SCL/LAD functions until they compile, TIA export/import, übersetzen, or compile loops.
 license: MIT
 compatibility: opencode
 metadata:
@@ -11,14 +11,14 @@ metadata:
 
 # TIA PLC Workspace
 
-Work on TIA Portal PLC software through the **TiaOpenness MCP** and a **local file + git workspace**. TIA remains the compiler and source of truth for semantics; git detects changes.
+Work on TIA Portal PLC software through the **PlcAutomation MCP** and a **local file + git workspace**. TIA remains the compiler and source of truth for semantics; git detects changes.
 
 Read [mcp-tools.md](mcp-tools.md) only when a tool's parameters or result fields are unclear. Read [s7dcl.md](s7dcl.md) when creating or fixing SCL.
 
 ## Preconditions
 
 1. TIA Portal is running with the target project open (or open it with `tia_projects_open`).
-2. TiaOpenness REST + MCP are reachable (default MCP `http://localhost:6281/mcp`).
+2. PlcAutomation MCP is reachable at `http://localhost:6280/mcp`. Ports 6281 and 6282 are the REST APIs and have no `/mcp` route. Pass `tiaVersion` `20` or `21` on each TIA tool call. PLCSIM Advanced is a separate MCP at `http://localhost:6283/mcp` (instances and process start/stop/restart). Do not start PLCSIM via TIA REST.
 3. Every file tool needs an **absolute** `directory` on the machine that runs TIA Portal and the REST API. The API writes/reads files **directly in that folder**. It never appends project, PLC, or kind (`Blocks` / `UDTs` / `TagTables`) names — the skill builds those.
 
 If any MCP call fails with connection errors, stop and tell the user to start TiaREST/TiaMCP. Do not invent TIA content.

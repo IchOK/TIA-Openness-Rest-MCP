@@ -7,7 +7,7 @@ param(
   [Parameter(Mandatory = $true)]
   [string] $ExePath,
 
-  [string] $TiaVersion = "20.0",
+  [string] $TiaVersion = "21.0",
 
   # When set, do not attempt UAC elevation (used from MSBuild Post-Build).
   [switch] $NoElevate
@@ -57,10 +57,18 @@ function Update-OpennessWhitelist {
 
   # TIA Portal (64-bit) reads the native HKLM\SOFTWARE view.
   # Also write Wow6432Node so 32-bit tools see the same entry.
+  # V21+: versionsunabhängige AllowList zusätzlich zur versionierten Whitelist.
   $roots = @(
     "HKLM:\SOFTWARE\Siemens\Automation\Openness\$TiaVersion\Whitelist\$exeName",
     "HKLM:\SOFTWARE\WOW6432Node\Siemens\Automation\Openness\$TiaVersion\Whitelist\$exeName"
   )
+  $major = ($TiaVersion -split '\.')[0]
+  if ([int]$major -ge 21) {
+    $roots += @(
+      "HKLM:\SOFTWARE\Siemens\Automation\Openness\AllowList\$exeName",
+      "HKLM:\SOFTWARE\WOW6432Node\Siemens\Automation\Openness\AllowList\$exeName"
+    )
+  }
 
   foreach ($root in $roots) {
     if (Test-Path -LiteralPath $root) {

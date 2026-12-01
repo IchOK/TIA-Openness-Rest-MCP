@@ -1,0 +1,40 @@
+#Version: 2.0
+
+StructureTagTypes:
+  PLC_LIB_tqStateMachine_ButtonState_T:
+    Members:
+      iStart:
+        DataType: UInt
+      iHold:
+        DataType: UInt
+      iRestart:
+        DataType: UInt
+      iPause:
+        DataType: UInt
+      iResume:
+        DataType: UInt
+      iStopp:
+        DataType: UInt
+      iAbort:
+        DataType: UInt
+      iFinalize:
+        DataType: UInt
+      iInterlock:
+        DataType: UInt
+  PLC_LIB_tqStateMachine_Hmi_T:
+    Members:
+      iState:
+        DataType: UInt
+      stButton:
+        DataType: StructRef
+        StructureType: PLC_LIB_tqStateMachine_ButtonState_T
+  PLC_LIB_tbMode_Hmi_T:
+    Members:
+      iOper:
+        DataType: USInt
+      iSignal:
+        DataType: USInt
+      iCheck:
+        DataType: USInt
+      iExtern:
+        DataType: USInt

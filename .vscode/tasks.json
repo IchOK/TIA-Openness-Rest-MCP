@@ -7,7 +7,7 @@
       "command": "dotnet",
       "args": [
         "build",
-        "${workspaceFolder}/TiaOpenness_Tool_Consts/TiaOpenness_Tool_Shared.csproj",
+        "${workspaceFolder}/PlcAutomation_Tool_Consts/PlcAutomation_Tool_Shared.csproj",
         "-c",
         "Debug",
         "--no-incremental"
@@ -21,7 +21,7 @@
       "command": "dotnet",
       "args": [
         "msbuild",
-        "${workspaceFolder}/TiaOpenness_Tool_TiaREST/TiaOpenness_Tool_TiaREST.csproj",
+        "${workspaceFolder}/PlcAutomation_Tool_TiaREST/PlcAutomation_Tool_TiaREST.csproj",
         "/p:Configuration=Debug",
         "/t:Rebuild",
         "/v:m"
@@ -35,7 +35,7 @@
     {
       "label": "update-openness-whitelist",
       "type": "shell",
-      "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"${workspaceFolder}/scripts/Update-TiaOpennessWhitelist.ps1\" -ExePath \"${workspaceFolder}/TiaOpenness_Tool_TiaREST/bin/Debug/TiaOpenness_Tool_TiaREST.exe\" -TiaVersion \"20.0\"",
+      "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"${workspaceFolder}/scripts/Update-TiaOpennessWhitelist.ps1\" -ExePath \"${workspaceFolder}/PlcAutomation_Tool_TiaREST/bin/Debug/v21/PlcAutomation_Tool_TiaREST.exe\" -TiaVersion \"21.0\" ; powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"${workspaceFolder}/scripts/Update-TiaOpennessWhitelist.ps1\" -ExePath \"${workspaceFolder}/PlcAutomation_Tool_TiaREST/bin/Debug/v20/PlcAutomation_Tool_TiaREST.exe\" -TiaVersion \"20.0\"",
       "problemMatcher": [],
       "presentation": {
         "reveal": "always",
@@ -57,7 +57,7 @@
       "command": "dotnet",
       "args": [
         "build",
-        "${workspaceFolder}/TiaOpenness_Tool_TiaMCP/TiaOpenness_Tool_TiaMCP.csproj",
+        "${workspaceFolder}/PlcAutomation_Tool_TiaMCP/PlcAutomation_Tool_TiaMCP.csproj",
         "-c",
         "Debug",
         "--no-incremental"
@@ -68,15 +68,30 @@
       "group": "build"
     },
     {
+      "label": "rebuild-plcsim-mcp",
+      "type": "process",
+      "command": "dotnet",
+      "args": [
+        "build",
+        "${workspaceFolder}/PlcAutomation_Tool_PlcSimMCP/PlcAutomation_Tool_PlcSimMCP.csproj",
+        "-c",
+        "Debug",
+        "--no-incremental"
+      ],
+      "problemMatcher": "$msCompile",
+      "group": "build",
+      "detail": "Baut den eigenstaendigen PLCSIM-Advanced-MCP (Port 6283)"
+    },
+    {
       "label": "rebuild-all",
       "dependsOrder": "sequence",
-      "dependsOn": ["rebuild-rest", "rebuild-mcp"],
+      "dependsOn": ["rebuild-rest", "rebuild-mcp", "rebuild-plcsim-mcp"],
       "problemMatcher": [],
       "group": {
         "kind": "build",
         "isDefault": true
       },
-      "detail": "Baut Shared, TiaREST und TiaMCP neu (Debug) inkl. Openness-Whitelist"
+      "detail": "Baut Shared, TiaREST, TiaMCP und PlcSim-MCP neu (Debug) inkl. Openness-Whitelist"
     }
   ]
 }

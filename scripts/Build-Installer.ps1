@@ -1,10 +1,9 @@
-# Builds REST-API and MCP server in Release and packs them into installer\output\TiaOpennessTools_Setup_<Version>.exe.
-# Layout after installation: <InstallDir>\TiaREST, <InstallDir>\TiaMCP.
-# Release contains no Openness whitelist handling; TIA Portal asks for access on the first attach.
-# The MCP server is published self-contained (win-x64), so the target machine needs no .NET runtime for it.
+# Builds REST-API (V20 + V21 runtimes), TIA MCP and PlcSim MCP in Release and packs them into
+# installer\output\PlcAutomation_Tools_Setup_<Version>.exe.
+# Layout after installation: <InstallDir>\TiaREST\runtimes\v20|v21, <InstallDir>\TiaMCP, <InstallDir>\PlcSimMCP.
 # Requires Inno Setup 6 (winget install JRSoftware.InnoSetup).
 param(
-  [string] $Version = "1.3.0",
+  [string] $Version = "1.5.0",
   [string] $IsccPath
 )
 
@@ -30,32 +29,51 @@ if (Test-Path -LiteralPath $stage) {
 $restStage = New-Item -ItemType Directory -Path (Join-Path $stage "TiaREST")
 $mcpStage = Join-Path $stage "TiaMCP"
 
-Write-Host "== REST-API (Release)"
-dotnet msbuild "$root\TiaOpenness_Tool_TiaREST\TiaOpenness_Tool_TiaREST.csproj" /p:Configuration=Release /t:Rebuild /v:m -nologo
-if ($LASTEXITCODE -ne 0) { throw "REST build failed." }
-Get-ChildItem "$root\TiaOpenness_Tool_TiaREST\bin\Release" -File |
-  Where-Object { $_.Extension -in ".exe", ".dll", ".config", ".json" -or $_.Name -eq "TiaOpenness_Tool_TiaREST.xml" } |
-  Copy-Item -Destination $restStage
-$wwwrootSrc = Join-Path "$root\TiaOpenness_Tool_TiaREST\bin\Release" "wwwroot"
-if (-not (Test-Path -LiteralPath $wwwrootSrc)) {
-  throw "wwwroot missing in Release output (Web UI). Rebuild REST first."
+function Copy-RestRuntime {
+  param([string] $OpennessTarget, [string] $Subdir, [string] $AppsettingsSource)
+  Write-Host "== REST-API $OpennessTarget (Release)"
+  dotnet msbuild "$root\PlcAutomation_Tool_TiaREST\PlcAutomation_Tool_TiaREST.csproj" `
+    /p:Configuration=Release /p:OpennessTarget=$OpennessTarget /t:Rebuild /v:m -nologo
+  if ($LASTEXITCODE -ne 0) { throw "REST $OpennessTarget build failed." }
+  $out = Join-Path $root "PlcAutomation_Tool_TiaREST\bin\Release\$Subdir"
+  $dest = New-Item -ItemType Directory -Path (Join-Path $restStage "runtimes\$Subdir")
+  Get-ChildItem $out -File |
+    Where-Object { $_.Extension -in ".exe", ".dll", ".config", ".json" -or $_.Name -eq "PlcAutomation_Tool_TiaREST.xml" } |
+    Copy-Item -Destination $dest
+  $wwwrootSrc = Join-Path $out "wwwroot"
+  if (-not (Test-Path -LiteralPath $wwwrootSrc)) {
+    throw "wwwroot missing in $OpennessTarget Release output."
+  }
+  Copy-Item -LiteralPath $wwwrootSrc -Destination (Join-Path $dest "wwwroot") -Recurse -Force
+  Copy-Item -LiteralPath $AppsettingsSource -Destination (Join-Path $dest "appsettings.json") -Force
 }
-Copy-Item -LiteralPath $wwwrootSrc -Destination (Join-Path $restStage "wwwroot") -Recurse -Force
+
+$restProj = Join-Path $root "PlcAutomation_Tool_TiaREST"
+Copy-RestRuntime -OpennessTarget "V20" -Subdir "v20" -AppsettingsSource (Join-Path $restProj "appsettings.v20.json")
+Copy-RestRuntime -OpennessTarget "V21" -Subdir "v21" -AppsettingsSource (Join-Path $restProj "appsettings.json")
 
 Write-Host "== MCP-Server (Release, self-contained win-x64)"
-dotnet publish "$root\TiaOpenness_Tool_TiaMCP\TiaOpenness_Tool_TiaMCP.csproj" -c Release -r win-x64 --self-contained true -o $mcpStage -nologo -v:m
+dotnet publish "$root\PlcAutomation_Tool_TiaMCP\PlcAutomation_Tool_TiaMCP.csproj" -c Release -r win-x64 --self-contained true -o $mcpStage -nologo -v:m
 if ($LASTEXITCODE -ne 0) { throw "MCP publish failed." }
 Get-ChildItem $mcpStage -Filter *.pdb -Recurse | Remove-Item
 
-# The installer suggests the values of the shipped appsettings.json and writes the user's choice back into them.
-$restDefaults = (Get-Content -LiteralPath (Join-Path $restStage "appsettings.json") -Raw | ConvertFrom-Json).TiaRest
+$plcSimStage = Join-Path $stage "PlcSimMCP"
+Write-Host "== PlcSim-MCP (Release, self-contained win-x64)"
+dotnet publish "$root\PlcAutomation_Tool_PlcSimMCP\PlcAutomation_Tool_PlcSimMCP.csproj" -c Release -r win-x64 --self-contained true -o $plcSimStage -nologo -v:m
+if ($LASTEXITCODE -ne 0) { throw "PlcSim MCP publish failed." }
+Get-ChildItem $plcSimStage -Filter *.pdb -Recurse | Remove-Item
+
 $mcpDefaults = (Get-Content -LiteralPath (Join-Path $mcpStage "appsettings.json") -Raw | ConvertFrom-Json).TiaMcp
+$plcSimDefaults = (Get-Content -LiteralPath (Join-Path $plcSimStage "appsettings.json") -Raw | ConvertFrom-Json).PlcSimMcp
+$defaultSiemens = "C:\Program Files\Siemens\Automation"
 
 Write-Host "== Installer"
 & $IsccPath "/DAppVersion=$Version" "/DStageDir=$stage" `
-  "/DDefaultMcpPort=$($mcpDefaults.Port)" "/DDefaultRestPort=$($restDefaults.Port)" `
-  "/DDefaultSiemensPath=$($restDefaults.SiemensPath)" "/DDefaultTiaVersion=$($restDefaults.TiaVersion)" `
-  "$installerDir\TiaOpennessTools.iss"
+  "/DDefaultMcpPort=$($mcpDefaults.Port)" `
+  "/DDefaultPlcSimMcpPort=$($plcSimDefaults.Port)" `
+  "/DDefaultRestPortV20=6281" "/DDefaultRestPortV21=6282" `
+  "/DDefaultSiemensPath=$defaultSiemens" `
+  "$installerDir\PlcAutomation_Tools.iss"
 if ($LASTEXITCODE -ne 0) { throw "Inno Setup failed." }
 
-Write-Host "Installer: $installerDir\output\TiaOpennessTools_Setup_$Version.exe"
+Write-Host "Installer: $installerDir\output\PlcAutomation_Tools_Setup_$Version.exe"

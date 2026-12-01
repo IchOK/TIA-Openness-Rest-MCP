@@ -6,23 +6,31 @@
       "type": "node-terminal",
       "request": "launch",
       "preLaunchTask": "rebuild-rest",
-      "command": "& \"${workspaceFolder}/TiaOpenness_Tool_TiaREST/bin/Debug/TiaOpenness_Tool_TiaREST.exe\"",
-      "cwd": "${workspaceFolder}/TiaOpenness_Tool_TiaREST/bin/Debug"
+      "command": "& \"${workspaceFolder}/PlcAutomation_Tool_TiaREST/bin/Debug/PlcAutomation_Tool_TiaREST.exe\"",
+      "cwd": "${workspaceFolder}/PlcAutomation_Tool_TiaREST/bin/Debug"
+    },
+    {
+      "name": "TiaPlcSimMCP",
+      "type": "node-terminal",
+      "request": "launch",
+      "preLaunchTask": "rebuild-plcsim-mcp",
+      "command": "Start-Process -FilePath \"${workspaceFolder}/PlcAutomation_Tool_PlcSimMCP/bin/Debug/net10.0/PlcAutomation_Tool_PlcSimMCP.exe\" -WorkingDirectory \"${workspaceFolder}/PlcAutomation_Tool_PlcSimMCP/bin/Debug/net10.0\"",
+      "cwd": "${workspaceFolder}/PlcAutomation_Tool_PlcSimMCP/bin/Debug/net10.0"
     },
     {
       "name": "TiaMCP",
       "type": "node-terminal",
       "request": "launch",
       "preLaunchTask": "rebuild-all",
-      "command": "dotnet exec \"${workspaceFolder}/TiaOpenness_Tool_TiaMCP/bin/Debug/net10.0/TiaOpenness_Tool_TiaMCP.dll\" --restpath \"${workspaceFolder}/TiaOpenness_Tool_TiaREST/bin/Debug/TiaOpenness_Tool_TiaREST.exe\"",
-      "cwd": "${workspaceFolder}/TiaOpenness_Tool_TiaMCP"
+      "command": "Start-Process -FilePath \"${workspaceFolder}/PlcAutomation_Tool_TiaMCP/bin/Debug/net10.0/PlcAutomation_Tool_TiaMCP.exe\" -WorkingDirectory \"${workspaceFolder}/PlcAutomation_Tool_TiaMCP/bin/Debug/net10.0\"",
+      "cwd": "${workspaceFolder}/PlcAutomation_Tool_TiaMCP/bin/Debug/net10.0"
     },
     {
       "name": "TiaREST (compound)",
       "type": "node-terminal",
       "request": "launch",
-      "command": "& \"${workspaceFolder}/TiaOpenness_Tool_TiaREST/bin/Debug/TiaOpenness_Tool_TiaREST.exe\"",
-      "cwd": "${workspaceFolder}/TiaOpenness_Tool_TiaREST/bin/Debug",
+      "command": "& \"${workspaceFolder}/PlcAutomation_Tool_TiaREST/bin/Debug/PlcAutomation_Tool_TiaREST.exe\"",
+      "cwd": "${workspaceFolder}/PlcAutomation_Tool_TiaREST/bin/Debug",
       "presentation": {
         "hidden": true,
         "group": "compound",
@@ -33,8 +41,8 @@
       "name": "TiaMCP (compound)",
       "type": "node-terminal",
       "request": "launch",
-      "command": "dotnet exec \"${workspaceFolder}/TiaOpenness_Tool_TiaMCP/bin/Debug/net10.0/TiaOpenness_Tool_TiaMCP.dll\" --restpath \"${workspaceFolder}/TiaOpenness_Tool_TiaREST/bin/Debug/TiaOpenness_Tool_TiaREST.exe\"",
-      "cwd": "${workspaceFolder}/TiaOpenness_Tool_TiaMCP",
+      "command": "Start-Process -FilePath \"${workspaceFolder}/PlcAutomation_Tool_TiaMCP/bin/Debug/net10.0/PlcAutomation_Tool_TiaMCP.exe\" -WorkingDirectory \"${workspaceFolder}/PlcAutomation_Tool_TiaMCP/bin/Debug/net10.0\"",
+      "cwd": "${workspaceFolder}/PlcAutomation_Tool_TiaMCP/bin/Debug/net10.0",
       "presentation": {
         "hidden": true,
         "group": "compound",

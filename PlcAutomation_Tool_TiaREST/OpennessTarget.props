@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- OpennessTarget=V20|V21 (Default V21). Beispiel: msbuild /p:OpennessTarget=V20 -->
+  <PropertyGroup>
+    <OpennessTarget Condition=" '$(OpennessTarget)' == '' ">V21</OpennessTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(OpennessTarget)' == 'V20' ">
+    <OpennessDefine>OPENNESS_V20</OpennessDefine>
+    <OpennessOutSubdir>v20</OpennessOutSubdir>
+    <OpennessWhitelistVersion>20.0</OpennessWhitelistVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(OpennessTarget)' == 'V21' ">
+    <OpennessDefine>OPENNESS_V21</OpennessDefine>
+    <OpennessOutSubdir>v21</OpennessOutSubdir>
+    <OpennessWhitelistVersion>21.0</OpennessWhitelistVersion>
+  </PropertyGroup>
+</Project>

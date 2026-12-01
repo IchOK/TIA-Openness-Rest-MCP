@@ -1,0 +1,9 @@
+﻿<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Project Path="PlcAutomation_Tool_Consts/PlcAutomation_Tool_Shared.csproj" Id="69b2b44b-2011-4200-93b5-003783fd1650" />
+  <Project Path="PlcAutomation_Tool_TiaMCP/PlcAutomation_Tool_TiaMCP.csproj" />
+  <Project Path="PlcAutomation_Tool_TiaREST/PlcAutomation_Tool_TiaREST.csproj" Id="b419e7bc-1d13-45fd-ba58-c7eebd0584b9" />
+  <Project Path="PlcAutomation_Tool_PlcSimMCP/PlcAutomation_Tool_PlcSimMCP.csproj" />
+</Solution>

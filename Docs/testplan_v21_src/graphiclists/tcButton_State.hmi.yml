@@ -1,0 +1,2574 @@
+#Version: 2.0
+
+GraphicListContainers:
+  DeviceGraphicList:
+    ResourceListType: GraphicList
+    ResourceLists:
+      tvNavi_Level3_ButtonGrafic:
+        Entries:
+          Graphic_list_entry_0:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tvBlank
+          Graphic_list_entry_1:
+            Value: -32000
+            FromValue: -32000
+            ToValue: -32000
+            Graphic: GraphicLibrary.tvIcon_PageUp_Disable
+          Graphic_list_entry_2:
+            Value: -32001
+            FromValue: -32001
+            ToValue: -32001
+            Graphic: GraphicLibrary.tvIcon_PageDown_Disable
+      tvNavi_Level2_ButtonGrafic:
+        Entries:
+          Graphic_list_entry_0:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tvBlank
+          Graphic_list_entry_1:
+            Value: -32000
+            FromValue: -32000
+            ToValue: -32000
+            Graphic: GraphicLibrary.tvIcon_RegisterBevor_Disable
+          Graphic_list_entry_2:
+            Value: -32001
+            FromValue: -32001
+            ToValue: -32001
+            Graphic: GraphicLibrary.tvIcon_RegisterNext_Disable
+      tvSystem_UserLock:
+        Entries:
+          Graphic_list_entry_0:
+            Graphic: GraphicLibrary.tvSystem_UserLockClose_Enabled
+          Graphic_list_entry_1:
+            Value: 1
+            FromValue: 1
+            ToValue: 1
+            Graphic: GraphicLibrary.tvSystem_UserLockOpen_Selected
+      tvSystem_ShowBMK:
+        Entries:
+          Graphic_list_entry_0:
+            Graphic: GraphicLibrary.tvSystem_ShowBMK_Enabled
+          Graphic_list_entry_1:
+            Value: 1
+            FromValue: 1
+            ToValue: 1
+            Graphic: GraphicLibrary.tvSystem_ShowBMK_Selected
+      tvNavi_Level2_ButtonGrafic_Sel:
+        Entries:
+          Graphic_list_entry_0:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tvBlank
+          Graphic_list_entry_1:
+            Value: 32000
+            FromValue: 32000
+            ToValue: 32000
+            Graphic: GraphicLibrary.tvIcon_RegisterBevor
+          Graphic_list_entry_2:
+            Value: 32001
+            FromValue: 32001
+            ToValue: 32001
+            Graphic: GraphicLibrary.tvIcon_RegisterNext
+      tvNavi_Level3_ButtonGrafic_Sel:
+        Entries:
+          Graphic_list_entry_0:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tvBlank
+          Graphic_list_entry_1:
+            Value: 32000
+            FromValue: 32000
+            ToValue: 32000
+            Graphic: GraphicLibrary.tvIcon_PageUp
+          Graphic_list_entry_2:
+            Value: 32001
+            FromValue: 32001
+            ToValue: 32001
+            Graphic: GraphicLibrary.tvIcon_PageDown
+      tcMode_Oper:
+        Entries:
+          Graphic_list_entry_0:
+            Value: 1
+            FromValue: 1
+            ToValue: 1
+            Graphic: GraphicLibrary.tcModeOper_Manual
+          Graphic_list_entry_1:
+            Value: 2
+            FromValue: 2
+            ToValue: 2
+            Graphic: GraphicLibrary.tcModeOper_Service
+          Graphic_list_entry_2:
+            Value: 3
+            FromValue: 3
+            ToValue: 3
+            Graphic: GraphicLibrary.tcModeOper_SingleStep
+          Graphic_list_entry_3:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tvBlank
+      tcMode_Signal:
+        Entries:
+          Graphic_list_entry_0:
+            Value: 1
+            FromValue: 1
+            ToValue: 1
+            Graphic: GraphicLibrary.tcModeSignal_Ignor
+          Graphic_list_entry_1:
+            Value: 2
+            FromValue: 2
+            ToValue: 2
+            Graphic: GraphicLibrary.tcModeSignal_Sim
+          Graphic_list_entry_2:
+            Type: Range
+            Value: 3
+            FromValue: 3
+            ToValue: 3
+            Graphic: GraphicLibrary.tcModeSignal_Subst
+          Graphic_list_entry_3:
+            Type: Range
+            Value: 4
+            FromValue: 4
+            ToValue: 4
+            Graphic: GraphicLibrary.tcModeSignal_Old
+          Graphic_list_entry_4:
+            Value: 5
+            FromValue: 5
+            ToValue: 5
+            Graphic: GraphicLibrary.tcModeSignal_Force
+          Graphic_list_entry_5:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tvBlank
+      tcMode_Check:
+        Entries:
+          Graphic_list_entry_0:
+            Value: 1
+            FromValue: 1
+            ToValue: 1
+            Graphic: GraphicLibrary.tcModeCheck_Block
+          Graphic_list_entry_1:
+            Value: 2
+            FromValue: 2
+            ToValue: 2
+            Graphic: GraphicLibrary.tcModeCheck_Warning
+          Graphic_list_entry_2:
+            Value: 3
+            FromValue: 3
+            ToValue: 3
+            Graphic: GraphicLibrary.tcModeCheck_Alarm
+          Graphic_list_entry_3:
+            Value: 4
+            FromValue: 4
+            ToValue: 4
+            Graphic: GraphicLibrary.tcModeCheck_Runningfault
+          Graphic_list_entry_4:
+            Value: 5
+            FromValue: 5
+            ToValue: 5
+            Graphic: GraphicLibrary.tcModeCheck_Comfault
+          Graphic_list_entry_5:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tvBlank
+      tcMode_Extern:
+        Entries:
+          Graphic_list_entry_0:
+            Value: 1
+            FromValue: 1
+            ToValue: 1
+            Graphic: GraphicLibrary.tcModeExtern_Interlock
+          Graphic_list_entry_1:
+            Value: 2
+            FromValue: 2
+            ToValue: 2
+            Graphic: GraphicLibrary.tcModeExtern_Revision
+          Graphic_list_entry_2:
+            Value: 3
+            FromValue: 3
+            ToValue: 3
+            Graphic: GraphicLibrary.tcModeExtern_RevisionOn
+          Graphic_list_entry_3:
+            Value: 4
+            FromValue: 4
+            ToValue: 4
+            Graphic: GraphicLibrary.tcModeExtern_Allocated
+          Graphic_list_entry_4:
+            Value: 5
+            FromValue: 5
+            ToValue: 5
+            Graphic: GraphicLibrary.tcModeExtern_Hardware
+          Graphic_list_entry_5:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tvBlank
+      tcState_Motor:
+        Entries:
+          Graphic_list_entry_0:
+            Graphic: GraphicLibrary.tcState_Motor_UNDEF
+          Graphic_list_entry_1:
+            Value: 1
+            FromValue: 1
+            ToValue: 1
+            Graphic: GraphicLibrary.tcState_Motor_On
+          Graphic_list_entry_2:
+            Value: 2
+            FromValue: 2
+            ToValue: 2
+            Graphic: GraphicLibrary.tcState_Motor_Off
+          Graphic_list_entry_3:
+            Value: 3
+            FromValue: 3
+            ToValue: 3
+            Graphic: GraphicLibrary.tcState_Motor_Sp
+          Graphic_list_entry_4:
+            Value: 4
+            FromValue: 4
+            ToValue: 4
+            Graphic: GraphicLibrary.tcState_Motor_Fwd
+          Graphic_list_entry_5:
+            Value: 5
+            FromValue: 5
+            ToValue: 5
+            Graphic: GraphicLibrary.tcState_Motor_Rev
+          Graphic_list_entry_6:
+            Value: 6
+            FromValue: 6
+            ToValue: 6
+            Graphic: GraphicLibrary.tcState_Motor_Up
+          Graphic_list_entry_7:
+            Value: 7
+            FromValue: 7
+            ToValue: 7
+            Graphic: GraphicLibrary.tcState_Motor_Down
+          Graphic_list_entry_8:
+            Value: 12
+            FromValue: 12
+            ToValue: 12
+            Graphic: GraphicLibrary.tcState_Motor_Fix
+          Graphic_list_entry_9:
+            Value: 13
+            FromValue: 13
+            ToValue: 13
+            Graphic: GraphicLibrary.tcState_Motor_Follow
+          Graphic_list_entry_10:
+            Value: 14
+            FromValue: 14
+            ToValue: 14
+            Graphic: GraphicLibrary.tcState_Motor_Fast
+          Graphic_list_entry_11:
+            Value: 15
+            FromValue: 15
+            ToValue: 15
+            Graphic: GraphicLibrary.tcState_Motor_Slow
+          Graphic_list_entry_12:
+            Value: 16
+            FromValue: 16
+            ToValue: 16
+            Graphic: GraphicLibrary.tcState_Motor_Init
+          Graphic_list_entry_13:
+            Value: 23
+            FromValue: 23
+            ToValue: 23
+            Graphic: GraphicLibrary.tcState_Motor_Freeze
+          Graphic_list_entry_14:
+            Value: 26
+            FromValue: 26
+            ToValue: 26
+            Graphic: GraphicLibrary.tcState_Motor_None
+          Graphic_list_entry_15:
+            Value: 30001
+            FromValue: 30001
+            ToValue: 30001
+            Graphic: GraphicLibrary.tcState_Motor_On_GoTo
+          Graphic_list_entry_16:
+            Value: 30002
+            FromValue: 30002
+            ToValue: 30002
+            Graphic: GraphicLibrary.tcState_Motor_Off_GoTo
+          Graphic_list_entry_17:
+            Value: 30003
+            FromValue: 30003
+            ToValue: 30003
+            Graphic: GraphicLibrary.tcState_Motor_Sp_GoTo
+          Graphic_list_entry_18:
+            Value: 30004
+            FromValue: 30004
+            ToValue: 30004
+            Graphic: GraphicLibrary.tcState_Motor_Fwd_GoTo
+          Graphic_list_entry_19:
+            Value: 30005
+            FromValue: 30005
+            ToValue: 30005
+            Graphic: GraphicLibrary.tcState_Motor_Rev_GoTo
+          Graphic_list_entry_20:
+            Value: 30006
+            FromValue: 30006
+            ToValue: 30006
+            Graphic: GraphicLibrary.tcState_Motor_Up_GoTo
+          Graphic_list_entry_21:
+            Value: 30007
+            FromValue: 30007
+            ToValue: 30007
+            Graphic: GraphicLibrary.tcState_Motor_Down_GoTo
+          Graphic_list_entry_22:
+            Value: 30012
+            FromValue: 30012
+            ToValue: 30012
+            Graphic: GraphicLibrary.tcState_Motor_Fix_GoTo
+          Graphic_list_entry_23:
+            Value: 30013
+            FromValue: 30013
+            ToValue: 30013
+            Graphic: GraphicLibrary.tcState_Motor_Follow_GoTo
+          Graphic_list_entry_24:
+            Value: 30014
+            FromValue: 30014
+            ToValue: 30014
+            Graphic: GraphicLibrary.tcState_Motor_Fast_GoTo
+          Graphic_list_entry_25:
+            Value: 30015
+            FromValue: 30015
+            ToValue: 30015
+            Graphic: GraphicLibrary.tcState_Motor_Slow_GoTo
+          Graphic_list_entry_26:
+            Value: 30016
+            FromValue: 30016
+            ToValue: 30016
+            Graphic: GraphicLibrary.tcState_Motor_Freeze_GoTo
+          Graphic_list_entry_27:
+            Value: 30023
+            FromValue: 30023
+            ToValue: 30023
+            Graphic: GraphicLibrary.tcState_Motor_Init_GoTo
+          Graphic_list_entry_28:
+            Type: Range
+            Value: 50000
+            FromValue: 50000
+            ToValue: 59999
+            Graphic: GraphicLibrary.tcState_Motor_Fault
+          Graphic_list_entry_29:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tcState_Motor_Off
+      tcState_Analog:
+        Entries:
+          Graphic_list_entry_0:
+            Graphic: GraphicLibrary.tcState_Analog_UNDEF
+          Graphic_list_entry_1:
+            Value: 1
+            FromValue: 1
+            ToValue: 1
+            Graphic: GraphicLibrary.tcState_Analog_On
+          Graphic_list_entry_2:
+            Value: 2
+            FromValue: 2
+            ToValue: 2
+            Graphic: GraphicLibrary.tcState_Analog_Off
+          Graphic_list_entry_3:
+            Value: 3
+            FromValue: 3
+            ToValue: 3
+            Graphic: GraphicLibrary.tcState_Analog_Sp
+          Graphic_list_entry_4:
+            Value: 4
+            FromValue: 4
+            ToValue: 4
+            Graphic: GraphicLibrary.tcState_Analog_Fwd
+          Graphic_list_entry_5:
+            Value: 5
+            FromValue: 5
+            ToValue: 5
+            Graphic: GraphicLibrary.tcState_Analog_Rev
+          Graphic_list_entry_6:
+            Value: 6
+            FromValue: 6
+            ToValue: 6
+            Graphic: GraphicLibrary.tcState_Analog_Up
+          Graphic_list_entry_7:
+            Value: 7
+            FromValue: 7
+            ToValue: 7
+            Graphic: GraphicLibrary.tcState_Analog_Down
+          Graphic_list_entry_8:
+            Value: 8
+            FromValue: 8
+            ToValue: 8
+            Graphic: GraphicLibrary.tcState_Analog_Open
+          Graphic_list_entry_9:
+            Value: 9
+            FromValue: 9
+            ToValue: 9
+            Graphic: GraphicLibrary.tcState_Analog_Close
+          Graphic_list_entry_10:
+            Value: 10
+            FromValue: 10
+            ToValue: 10
+            Graphic: GraphicLibrary.tcState_Analog_Way1
+          Graphic_list_entry_11:
+            Value: 11
+            FromValue: 11
+            ToValue: 11
+            Graphic: GraphicLibrary.tcState_Analog_Way2
+          Graphic_list_entry_12:
+            Value: 12
+            FromValue: 12
+            ToValue: 12
+            Graphic: GraphicLibrary.tcState_Analog_Fix
+          Graphic_list_entry_13:
+            Value: 13
+            FromValue: 13
+            ToValue: 13
+            Graphic: GraphicLibrary.tcState_Analog_Follow
+          Graphic_list_entry_14:
+            Value: 14
+            FromValue: 14
+            ToValue: 14
+            Graphic: GraphicLibrary.tcState_Analog_Fast
+          Graphic_list_entry_15:
+            Value: 15
+            FromValue: 15
+            ToValue: 15
+            Graphic: GraphicLibrary.tcState_Analog_Slow
+          Graphic_list_entry_16:
+            Value: 10001
+            FromValue: 10001
+            ToValue: 10001
+            Graphic: GraphicLibrary.tcState_Analog_On_GoTo
+          Graphic_list_entry_17:
+            Value: 10002
+            FromValue: 10002
+            ToValue: 10002
+            Graphic: GraphicLibrary.tcState_Analog_Off_GoTo
+          Graphic_list_entry_18:
+            Value: 10003
+            FromValue: 10003
+            ToValue: 10003
+            Graphic: GraphicLibrary.tcState_Analog_Sp_GoTo
+          Graphic_list_entry_19:
+            Value: 10004
+            FromValue: 10004
+            ToValue: 10004
+            Graphic: GraphicLibrary.tcState_Analog_Fwd_GoTo
+          Graphic_list_entry_20:
+            Value: 10005
+            FromValue: 10005
+            ToValue: 10005
+            Graphic: GraphicLibrary.tcState_Analog_Rev_GoTo
+          Graphic_list_entry_21:
+            Value: 10006
+            FromValue: 10006
+            ToValue: 10006
+            Graphic: GraphicLibrary.tcState_Analog_Up_GoTo
+          Graphic_list_entry_22:
+            Value: 10007
+            FromValue: 10007
+            ToValue: 10007
+            Graphic: GraphicLibrary.tcState_Analog_Down_GoTo
+          Graphic_list_entry_23:
+            Value: 10008
+            FromValue: 10008
+            ToValue: 10008
+            Graphic: GraphicLibrary.tcState_Analog_Open_GoTo
+          Graphic_list_entry_24:
+            Value: 10009
+            FromValue: 10009
+            ToValue: 10009
+            Graphic: GraphicLibrary.tcState_Analog_Close_GoTo
+          Graphic_list_entry_25:
+            Value: 10010
+            FromValue: 10010
+            ToValue: 10010
+            Graphic: GraphicLibrary.tcState_Analog_Way1_GoTo
+          Graphic_list_entry_26:
+            Value: 10011
+            FromValue: 10011
+            ToValue: 10011
+            Graphic: GraphicLibrary.tcState_Analog_Way2_GoTo
+          Graphic_list_entry_27:
+            Value: 10012
+            FromValue: 10012
+            ToValue: 10012
+            Graphic: GraphicLibrary.tcState_Analog_Fix_GoTo
+          Graphic_list_entry_28:
+            Value: 10013
+            FromValue: 10013
+            ToValue: 10013
+            Graphic: GraphicLibrary.tcState_Analog_Follow_GoTo
+          Graphic_list_entry_29:
+            Value: 10014
+            FromValue: 10014
+            ToValue: 10014
+            Graphic: GraphicLibrary.tcState_Analog_Fast_GoTo
+          Graphic_list_entry_30:
+            Value: 10015
+            FromValue: 10015
+            ToValue: 10015
+            Graphic: GraphicLibrary.tcState_Analog_Slow_GoTo
+          Graphic_list_entry_31:
+            Value: 20000
+            FromValue: 20000
+            ToValue: 20000
+            Graphic: GraphicLibrary.tcState_Analog_Fault
+          Graphic_list_entry_32:
+            Value: 20001
+            FromValue: 20001
+            ToValue: 20001
+            Graphic: GraphicLibrary.tcState_Analog_None
+          Graphic_list_entry_33:
+            Value: 20003
+            FromValue: 20003
+            ToValue: 20003
+            Graphic: GraphicLibrary.tcState_Analog_Sim
+          Graphic_list_entry_34:
+            Value: 20004
+            FromValue: 20004
+            ToValue: 20004
+            Graphic: GraphicLibrary.tcState_Analog_AH
+          Graphic_list_entry_35:
+            Value: 20005
+            FromValue: 20005
+            ToValue: 20005
+            Graphic: GraphicLibrary.tcState_Analog_WH
+          Graphic_list_entry_36:
+            Value: 20006
+            FromValue: 20006
+            ToValue: 20006
+            Graphic: GraphicLibrary.tcState_Analog_WL
+          Graphic_list_entry_37:
+            Value: 20007
+            FromValue: 20007
+            ToValue: 20007
+            Graphic: GraphicLibrary.tcState_Analog_AL
+          Graphic_list_entry_38:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tcState_Analog_On
+      tcState_Digital:
+        Entries:
+          Graphic_list_entry_0:
+            Graphic: GraphicLibrary.tcState_Digital_UNDEF
+          Graphic_list_entry_1:
+            Value: 1
+            FromValue: 1
+            ToValue: 1
+            Graphic: GraphicLibrary.tcState_Digital_On
+          Graphic_list_entry_2:
+            Value: 3
+            FromValue: 3
+            ToValue: 3
+            Graphic: GraphicLibrary.tcState_Digital_Sp
+          Graphic_list_entry_3:
+            Value: 4
+            FromValue: 4
+            ToValue: 4
+            Graphic: GraphicLibrary.tcState_Digital_Fwd
+          Graphic_list_entry_4:
+            Value: 5
+            FromValue: 5
+            ToValue: 5
+            Graphic: GraphicLibrary.tcState_Digital_Rev
+          Graphic_list_entry_5:
+            Value: 6
+            FromValue: 6
+            ToValue: 6
+            Graphic: GraphicLibrary.tcState_Digital_Up
+          Graphic_list_entry_6:
+            Value: 7
+            FromValue: 7
+            ToValue: 7
+            Graphic: GraphicLibrary.tcState_Digital_Down
+          Graphic_list_entry_7:
+            Value: 8
+            FromValue: 8
+            ToValue: 8
+            Graphic: GraphicLibrary.tcState_Digital_Open
+          Graphic_list_entry_8:
+            Value: 9
+            FromValue: 9
+            ToValue: 9
+            Graphic: GraphicLibrary.tcState_Digital_Close
+          Graphic_list_entry_9:
+            Value: 10
+            FromValue: 10
+            ToValue: 10
+            Graphic: GraphicLibrary.tcState_Digital_Way1
+          Graphic_list_entry_10:
+            Value: 11
+            FromValue: 11
+            ToValue: 11
+            Graphic: GraphicLibrary.tcState_Digital_Way2
+          Graphic_list_entry_11:
+            Value: 12
+            FromValue: 12
+            ToValue: 12
+            Graphic: GraphicLibrary.tcState_Digital_Fix
+          Graphic_list_entry_12:
+            Value: 13
+            FromValue: 13
+            ToValue: 13
+            Graphic: GraphicLibrary.tcState_Digital_Follow
+          Graphic_list_entry_13:
+            Value: 14
+            FromValue: 14
+            ToValue: 14
+            Graphic: GraphicLibrary.tcState_Digital_Fast
+          Graphic_list_entry_14:
+            Value: 15
+            FromValue: 15
+            ToValue: 15
+            Graphic: GraphicLibrary.tcState_Digital_Slow
+          Graphic_list_entry_15:
+            Value: 16
+            FromValue: 16
+            ToValue: 16
+            Graphic: GraphicLibrary.tcState_Digital_Init
+          Graphic_list_entry_16:
+            Value: 19
+            FromValue: 19
+            ToValue: 19
+            Graphic: GraphicLibrary.tcState_Digital_Full
+          Graphic_list_entry_17:
+            Value: 20
+            FromValue: 20
+            ToValue: 20
+            Graphic: GraphicLibrary.tcState_Digital_Empty
+          Graphic_list_entry_18:
+            Value: 21
+            FromValue: 21
+            ToValue: 21
+            Graphic: GraphicLibrary.tcState_Digital_NotFull
+          Graphic_list_entry_19:
+            Value: 22
+            FromValue: 22
+            ToValue: 22
+            Graphic: GraphicLibrary.tcState_Digital_NotEmpty
+          Graphic_list_entry_20:
+            Value: 23
+            FromValue: 23
+            ToValue: 23
+            Graphic: GraphicLibrary.tcState_Digital_Freeze
+          Graphic_list_entry_21:
+            Value: 24
+            FromValue: 24
+            ToValue: 24
+            Graphic: GraphicLibrary.tcState_Digital_High
+          Graphic_list_entry_22:
+            Value: 25
+            FromValue: 25
+            ToValue: 25
+            Graphic: GraphicLibrary.tcState_Digital_Low
+          Graphic_list_entry_23:
+            Value: 26
+            FromValue: 26
+            ToValue: 26
+            Graphic: GraphicLibrary.tcState_Digital_None
+          Graphic_list_entry_24:
+            Value: 27
+            FromValue: 27
+            ToValue: 27
+            Graphic: GraphicLibrary.tcState_Digital_iO
+          Graphic_list_entry_25:
+            Value: 28
+            FromValue: 28
+            ToValue: 28
+            Graphic: GraphicLibrary.tcState_Digital_niO
+          Graphic_list_entry_26:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tcState_Digital_Off
+      tcState_PumpD:
+        Entries:
+          Graphic_list_entry_0:
+            Graphic: GraphicLibrary.tcState_PumpD_UNDEF
+          Graphic_list_entry_1:
+            Value: 1
+            FromValue: 1
+            ToValue: 1
+            Graphic: GraphicLibrary.tcState_PumpD_On
+          Graphic_list_entry_2:
+            Value: 2
+            FromValue: 2
+            ToValue: 2
+            Graphic: GraphicLibrary.tcState_PumpD_Off
+          Graphic_list_entry_3:
+            Value: 3
+            FromValue: 3
+            ToValue: 3
+            Graphic: GraphicLibrary.tcState_PumpD_Sp
+          Graphic_list_entry_4:
+            Value: 12
+            FromValue: 12
+            ToValue: 12
+            Graphic: GraphicLibrary.tcState_PumpD_Fix
+          Graphic_list_entry_5:
+            Value: 13
+            FromValue: 13
+            ToValue: 13
+            Graphic: GraphicLibrary.tcState_PumpD_Follow
+          Graphic_list_entry_6:
+            Value: 14
+            FromValue: 14
+            ToValue: 14
+            Graphic: GraphicLibrary.tcState_PumpD_Fast
+          Graphic_list_entry_7:
+            Value: 15
+            FromValue: 15
+            ToValue: 15
+            Graphic: GraphicLibrary.tcState_PumpD_Slow
+          Graphic_list_entry_8:
+            Value: 16
+            FromValue: 16
+            ToValue: 16
+            Graphic: GraphicLibrary.tcState_PumpD_Init
+          Graphic_list_entry_9:
+            Value: 23
+            FromValue: 23
+            ToValue: 23
+            Graphic: GraphicLibrary.tcState_PumpD_Freeze
+          Graphic_list_entry_10:
+            Value: 26
+            FromValue: 26
+            ToValue: 26
+            Graphic: GraphicLibrary.tcState_PumpD_None
+          Graphic_list_entry_11:
+            Value: 30001
+            FromValue: 30001
+            ToValue: 30001
+            Graphic: GraphicLibrary.tcState_PumpD_On_GoTo
+          Graphic_list_entry_12:
+            Value: 30002
+            FromValue: 30002
+            ToValue: 30002
+            Graphic: GraphicLibrary.tcState_PumpD_Off_GoTo
+          Graphic_list_entry_13:
+            Value: 30003
+            FromValue: 30003
+            ToValue: 30003
+            Graphic: GraphicLibrary.tcState_PumpD_Sp_GoTo
+          Graphic_list_entry_14:
+            Value: 30012
+            FromValue: 30012
+            ToValue: 30012
+            Graphic: GraphicLibrary.tcState_PumpD_Fix_GoTo
+          Graphic_list_entry_15:
+            Value: 30013
+            FromValue: 30013
+            ToValue: 30013
+            Graphic: GraphicLibrary.tcState_PumpD_Follow_GoTo
+          Graphic_list_entry_16:
+            Value: 30014
+            FromValue: 30014
+            ToValue: 30014
+            Graphic: GraphicLibrary.tcState_PumpD_Fast_GoTo
+          Graphic_list_entry_17:
+            Value: 30015
+            FromValue: 30015
+            ToValue: 30015
+            Graphic: GraphicLibrary.tcState_PumpD_Slow_GoTo
+          Graphic_list_entry_18:
+            Value: 30016
+            FromValue: 30016
+            ToValue: 30016
+            Graphic: GraphicLibrary.tcState_PumpD_Init_GoTo
+          Graphic_list_entry_19:
+            Value: 30023
+            FromValue: 30023
+            ToValue: 30023
+            Graphic: GraphicLibrary.tcState_PumpD_Freeze_GoTo
+          Graphic_list_entry_20:
+            Type: Range
+            Value: 50000
+            FromValue: 50000
+            ToValue: 59999
+            Graphic: GraphicLibrary.tcState_PumpD_Fault
+          Graphic_list_entry_21:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tcState_PumpD_Off
+      tcState_PumpL:
+        Entries:
+          Graphic_list_entry_0:
+            Graphic: GraphicLibrary.tcState_PumpL_UNDEF
+          Graphic_list_entry_1:
+            Value: 1
+            FromValue: 1
+            ToValue: 1
+            Graphic: GraphicLibrary.tcState_PumpL_On
+          Graphic_list_entry_2:
+            Value: 2
+            FromValue: 2
+            ToValue: 2
+            Graphic: GraphicLibrary.tcState_PumpL_Off
+          Graphic_list_entry_3:
+            Value: 3
+            FromValue: 3
+            ToValue: 3
+            Graphic: GraphicLibrary.tcState_PumpL_Sp
+          Graphic_list_entry_4:
+            Value: 12
+            FromValue: 12
+            ToValue: 12
+            Graphic: GraphicLibrary.tcState_PumpL_Fix
+          Graphic_list_entry_5:
+            Value: 13
+            FromValue: 13
+            ToValue: 13
+            Graphic: GraphicLibrary.tcState_PumpL_Follow
+          Graphic_list_entry_6:
+            Value: 14
+            FromValue: 14
+            ToValue: 14
+            Graphic: GraphicLibrary.tcState_PumpL_Fast
+          Graphic_list_entry_7:
+            Value: 15
+            FromValue: 15
+            ToValue: 15
+            Graphic: GraphicLibrary.tcState_PumpL_Slow
+          Graphic_list_entry_8:
+            Value: 16
+            FromValue: 16
+            ToValue: 16
+            Graphic: GraphicLibrary.tcState_PumpL_Init
+          Graphic_list_entry_9:
+            Value: 23
+            FromValue: 23
+            ToValue: 23
+            Graphic: GraphicLibrary.tcState_PumpL_Freeze
+          Graphic_list_entry_10:
+            Value: 26
+            FromValue: 26
+            ToValue: 26
+            Graphic: GraphicLibrary.tcState_PumpL_None
+          Graphic_list_entry_11:
+            Value: 30001
+            FromValue: 30001
+            ToValue: 30001
+            Graphic: GraphicLibrary.tcState_PumpL_On_GoTo
+          Graphic_list_entry_12:
+            Value: 30002
+            FromValue: 30002
+            ToValue: 30002
+            Graphic: GraphicLibrary.tcState_PumpL_Off_GoTo
+          Graphic_list_entry_13:
+            Value: 30003
+            FromValue: 30003
+            ToValue: 30003
+            Graphic: GraphicLibrary.tcState_PumpL_Sp_GoTo
+          Graphic_list_entry_14:
+            Value: 30012
+            FromValue: 30012
+            ToValue: 30012
+            Graphic: GraphicLibrary.tcState_PumpL_Fix_GoTo
+          Graphic_list_entry_15:
+            Value: 30013
+            FromValue: 30013
+            ToValue: 30013
+            Graphic: GraphicLibrary.tcState_PumpL_Follow_GoTo
+          Graphic_list_entry_16:
+            Value: 30014
+            FromValue: 30014
+            ToValue: 30014
+            Graphic: GraphicLibrary.tcState_PumpL_Fast_GoTo
+          Graphic_list_entry_17:
+            Value: 30015
+            FromValue: 30015
+            ToValue: 30015
+            Graphic: GraphicLibrary.tcState_PumpL_Slow_GoTo
+          Graphic_list_entry_18:
+            Value: 30016
+            FromValue: 30016
+            ToValue: 30016
+            Graphic: GraphicLibrary.tcState_PumpL_Init_GoTo
+          Graphic_list_entry_19:
+            Value: 30023
+            FromValue: 30023
+            ToValue: 30023
+            Graphic: GraphicLibrary.tcState_PumpL_Freeze_GoTo
+          Graphic_list_entry_20:
+            Type: Range
+            Value: 50000
+            FromValue: 50000
+            ToValue: 59999
+            Graphic: GraphicLibrary.tcState_PumpL_Fault
+          Graphic_list_entry_21:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tcState_PumpL_Off
+      tcState_PumpR:
+        Entries:
+          Graphic_list_entry_0:
+            Graphic: GraphicLibrary.tcState_PumpR_UNDEF
+          Graphic_list_entry_1:
+            Value: 1
+            FromValue: 1
+            ToValue: 1
+            Graphic: GraphicLibrary.tcState_PumpR_On
+          Graphic_list_entry_2:
+            Value: 2
+            FromValue: 2
+            ToValue: 2
+            Graphic: GraphicLibrary.tcState_PumpR_Off
+          Graphic_list_entry_3:
+            Value: 3
+            FromValue: 3
+            ToValue: 3
+            Graphic: GraphicLibrary.tcState_PumpR_Sp
+          Graphic_list_entry_4:
+            Value: 12
+            FromValue: 12
+            ToValue: 12
+            Graphic: GraphicLibrary.tcState_PumpR_Fix
+          Graphic_list_entry_5:
+            Value: 13
+            FromValue: 13
+            ToValue: 13
+            Graphic: GraphicLibrary.tcState_PumpR_Follow
+          Graphic_list_entry_6:
+            Value: 14
+            FromValue: 14
+            ToValue: 14
+            Graphic: GraphicLibrary.tcState_PumpR_Fast
+          Graphic_list_entry_7:
+            Value: 15
+            FromValue: 15
+            ToValue: 15
+            Graphic: GraphicLibrary.tcState_PumpR_Slow
+          Graphic_list_entry_8:
+            Value: 16
+            FromValue: 16
+            ToValue: 16
+            Graphic: GraphicLibrary.tcState_PumpR_Init
+          Graphic_list_entry_9:
+            Value: 23
+            FromValue: 23
+            ToValue: 23
+            Graphic: GraphicLibrary.tcState_PumpR_Freeze
+          Graphic_list_entry_10:
+            Value: 26
+            FromValue: 26
+            ToValue: 26
+            Graphic: GraphicLibrary.tcState_PumpR_None
+          Graphic_list_entry_11:
+            Value: 30001
+            FromValue: 30001
+            ToValue: 30001
+            Graphic: GraphicLibrary.tcState_PumpR_On_GoTo
+          Graphic_list_entry_12:
+            Value: 30002
+            FromValue: 30002
+            ToValue: 30002
+            Graphic: GraphicLibrary.tcState_PumpR_Off_GoTo
+          Graphic_list_entry_13:
+            Value: 30003
+            FromValue: 30003
+            ToValue: 30003
+            Graphic: GraphicLibrary.tcState_PumpR_Sp_GoTo
+          Graphic_list_entry_14:
+            Value: 30012
+            FromValue: 30012
+            ToValue: 30012
+            Graphic: GraphicLibrary.tcState_PumpR_Fix_GoTo
+          Graphic_list_entry_15:
+            Value: 30013
+            FromValue: 30013
+            ToValue: 30013
+            Graphic: GraphicLibrary.tcState_PumpR_Follow_GoTo
+          Graphic_list_entry_16:
+            Value: 30014
+            FromValue: 30014
+            ToValue: 30014
+            Graphic: GraphicLibrary.tcState_PumpR_Fast_GoTo
+          Graphic_list_entry_17:
+            Value: 30015
+            FromValue: 30015
+            ToValue: 30015
+            Graphic: GraphicLibrary.tcState_PumpR_Slow_GoTo
+          Graphic_list_entry_18:
+            Value: 30016
+            FromValue: 30016
+            ToValue: 30016
+            Graphic: GraphicLibrary.tcState_PumpR_Freeze_GoTo
+          Graphic_list_entry_19:
+            Value: 30023
+            FromValue: 30023
+            ToValue: 30023
+            Graphic: GraphicLibrary.tcState_PumpR_Init_GoTo
+          Graphic_list_entry_20:
+            Type: Range
+            Value: 50000
+            FromValue: 50000
+            ToValue: 59999
+            Graphic: GraphicLibrary.tcState_PumpR_Fault
+          Graphic_list_entry_21:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tcState_PumpR_Off
+      tcState_PumpU:
+        Entries:
+          Graphic_list_entry_0:
+            Graphic: GraphicLibrary.tcState_PumpU_UNDEF
+          Graphic_list_entry_1:
+            Value: 1
+            FromValue: 1
+            ToValue: 1
+            Graphic: GraphicLibrary.tcState_PumpU_On
+          Graphic_list_entry_2:
+            Value: 2
+            FromValue: 2
+            ToValue: 2
+            Graphic: GraphicLibrary.tcState_PumpU_Off
+          Graphic_list_entry_3:
+            Value: 3
+            FromValue: 3
+            ToValue: 3
+            Graphic: GraphicLibrary.tcState_PumpU_Sp
+          Graphic_list_entry_4:
+            Value: 12
+            FromValue: 12
+            ToValue: 12
+            Graphic: GraphicLibrary.tcState_PumpU_Fix
+          Graphic_list_entry_5:
+            Value: 13
+            FromValue: 13
+            ToValue: 13
+            Graphic: GraphicLibrary.tcState_PumpU_Follow
+          Graphic_list_entry_6:
+            Value: 14
+            FromValue: 14
+            ToValue: 14
+            Graphic: GraphicLibrary.tcState_PumpU_Fast
+          Graphic_list_entry_7:
+            Value: 15
+            FromValue: 15
+            ToValue: 15
+            Graphic: GraphicLibrary.tcState_PumpU_Slow
+          Graphic_list_entry_8:
+            Value: 16
+            FromValue: 16
+            ToValue: 16
+            Graphic: GraphicLibrary.tcState_PumpU_Init
+          Graphic_list_entry_9:
+            Value: 23
+            FromValue: 23
+            ToValue: 23
+            Graphic: GraphicLibrary.tcState_PumpU_Freeze
+          Graphic_list_entry_10:
+            Value: 26
+            FromValue: 26
+            ToValue: 26
+            Graphic: GraphicLibrary.tcState_PumpU_None
+          Graphic_list_entry_11:
+            Value: 30001
+            FromValue: 30001
+            ToValue: 30001
+            Graphic: GraphicLibrary.tcState_PumpU_On_GoTo
+          Graphic_list_entry_12:
+            Value: 30002
+            FromValue: 30002
+            ToValue: 30002
+            Graphic: GraphicLibrary.tcState_PumpU_Off_GoTo
+          Graphic_list_entry_13:
+            Value: 30003
+            FromValue: 30003
+            ToValue: 30003
+            Graphic: GraphicLibrary.tcState_PumpU_Sp_GoTo
+          Graphic_list_entry_14:
+            Value: 30012
+            FromValue: 30012
+            ToValue: 30012
+            Graphic: GraphicLibrary.tcState_PumpU_Fix_GoTo
+          Graphic_list_entry_15:
+            Value: 30013
+            FromValue: 30013
+            ToValue: 30013
+            Graphic: GraphicLibrary.tcState_PumpU_Follow_GoTo
+          Graphic_list_entry_16:
+            Value: 30014
+            FromValue: 30014
+            ToValue: 30014
+            Graphic: GraphicLibrary.tcState_PumpU_Fast_GoTo
+          Graphic_list_entry_17:
+            Value: 30015
+            FromValue: 30015
+            ToValue: 30015
+            Graphic: GraphicLibrary.tcState_PumpU_Slow_GoTo
+          Graphic_list_entry_18:
+            Value: 30016
+            FromValue: 30016
+            ToValue: 30016
+            Graphic: GraphicLibrary.tcState_PumpU_Freeze_GoTo
+          Graphic_list_entry_19:
+            Value: 30023
+            FromValue: 30023
+            ToValue: 30023
+            Graphic: GraphicLibrary.tcState_PumpU_Init_GoTo
+          Graphic_list_entry_20:
+            Type: Range
+            Value: 50000
+            FromValue: 50000
+            ToValue: 59999
+            Graphic: GraphicLibrary.tcState_PumpU_Fault
+          Graphic_list_entry_21:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tcState_PumpU_Off
+      tcState_ValveH:
+        Entries:
+          Graphic_list_entry_0:
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_UNDEF
+          Graphic_list_entry_1:
+            Value: 2
+            FromValue: 2
+            ToValue: 2
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Off_DeAct
+          Graphic_list_entry_2:
+            Value: 3
+            FromValue: 3
+            ToValue: 3
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Sp_Act
+          Graphic_list_entry_3:
+            Value: 8
+            FromValue: 8
+            ToValue: 8
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Open_Act
+          Graphic_list_entry_4:
+            Value: 9
+            FromValue: 9
+            ToValue: 9
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Close_DeAct
+          Graphic_list_entry_5:
+            Value: 12
+            FromValue: 12
+            ToValue: 12
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Fix_Act
+          Graphic_list_entry_6:
+            Value: 13
+            FromValue: 13
+            ToValue: 13
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Follow_Act
+          Graphic_list_entry_7:
+            Value: 16
+            FromValue: 16
+            ToValue: 16
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Init_Act
+          Graphic_list_entry_8:
+            Value: 23
+            FromValue: 23
+            ToValue: 23
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Freeze_Act
+          Graphic_list_entry_9:
+            Value: 26
+            FromValue: 26
+            ToValue: 26
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_None
+          Graphic_list_entry_10:
+            Value: 10002
+            FromValue: 10002
+            ToValue: 10002
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Off_DeAct
+          Graphic_list_entry_11:
+            Value: 10003
+            FromValue: 10003
+            ToValue: 10003
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Sp_DeAct
+          Graphic_list_entry_12:
+            Value: 10008
+            FromValue: 10008
+            ToValue: 10008
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Open_DeAct
+          Graphic_list_entry_13:
+            Value: 10009
+            FromValue: 10009
+            ToValue: 10009
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Close_DeAct
+          Graphic_list_entry_14:
+            Value: 10012
+            FromValue: 10012
+            ToValue: 10012
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Fix_DeAct
+          Graphic_list_entry_15:
+            Value: 10013
+            FromValue: 10013
+            ToValue: 10013
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Follow_DeAct
+          Graphic_list_entry_16:
+            Value: 10016
+            FromValue: 10016
+            ToValue: 10016
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Init_DeAct
+          Graphic_list_entry_17:
+            Value: 10023
+            FromValue: 10023
+            ToValue: 10023
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Freeze_DeAct
+          Graphic_list_entry_18:
+            Value: 20002
+            FromValue: 20002
+            ToValue: 20002
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Off_Act
+          Graphic_list_entry_19:
+            Value: 20003
+            FromValue: 20003
+            ToValue: 20003
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Sp_Act
+          Graphic_list_entry_20:
+            Value: 20008
+            FromValue: 20008
+            ToValue: 20008
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Open_Act
+          Graphic_list_entry_21:
+            Value: 20009
+            FromValue: 20009
+            ToValue: 20009
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Close_Act
+          Graphic_list_entry_22:
+            Value: 20012
+            FromValue: 20012
+            ToValue: 20012
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Fix_Act
+          Graphic_list_entry_23:
+            Value: 20013
+            FromValue: 20013
+            ToValue: 20013
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Follow_Act
+          Graphic_list_entry_24:
+            Value: 20016
+            FromValue: 20016
+            ToValue: 20016
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Init_Act
+          Graphic_list_entry_25:
+            Value: 20023
+            FromValue: 20023
+            ToValue: 20023
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Freeze_Act
+          Graphic_list_entry_26:
+            Value: 30002
+            FromValue: 30002
+            ToValue: 30002
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Off_GoTo
+          Graphic_list_entry_27:
+            Value: 30003
+            FromValue: 30003
+            ToValue: 30003
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Sp_GoTo
+          Graphic_list_entry_28:
+            Value: 30008
+            FromValue: 30008
+            ToValue: 30008
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Open_GoTo
+          Graphic_list_entry_29:
+            Value: 30009
+            FromValue: 30009
+            ToValue: 30009
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Close_GoTo
+          Graphic_list_entry_30:
+            Value: 30012
+            FromValue: 30012
+            ToValue: 30012
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Fix_GoTo
+          Graphic_list_entry_31:
+            Value: 30013
+            FromValue: 30013
+            ToValue: 30013
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Follow_GoTo
+          Graphic_list_entry_32:
+            Value: 30016
+            FromValue: 30016
+            ToValue: 30016
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Init_GoTo
+          Graphic_list_entry_33:
+            Value: 30023
+            FromValue: 30023
+            ToValue: 30023
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Freeze_GoTo
+          Graphic_list_entry_34:
+            Type: Range
+            Value: 50000
+            FromValue: 50000
+            ToValue: 59999
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Fault
+          Graphic_list_entry_35:
+            Type: Range
+            Value: 70
+            FromValue: 70
+            ToValue: 71
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Close_DeAct
+          Graphic_list_entry_36:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tcState_ValveH_Klappe_Close_DeAct
+      tcState_ValveV:
+        Entries:
+          Graphic_list_entry_0:
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_UNDEF
+          Graphic_list_entry_1:
+            Value: 2
+            FromValue: 2
+            ToValue: 2
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Off_DeAct
+          Graphic_list_entry_2:
+            Value: 3
+            FromValue: 3
+            ToValue: 3
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Sp_Act
+          Graphic_list_entry_3:
+            Value: 8
+            FromValue: 8
+            ToValue: 8
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Open_Act
+          Graphic_list_entry_4:
+            Value: 9
+            FromValue: 9
+            ToValue: 9
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Close_DeAct
+          Graphic_list_entry_5:
+            Value: 12
+            FromValue: 12
+            ToValue: 12
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Fix_Act
+          Graphic_list_entry_6:
+            Value: 13
+            FromValue: 13
+            ToValue: 13
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Follow_Act
+          Graphic_list_entry_7:
+            Value: 16
+            FromValue: 16
+            ToValue: 16
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Init_Act
+          Graphic_list_entry_8:
+            Value: 23
+            FromValue: 23
+            ToValue: 23
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Freeze_Act
+          Graphic_list_entry_9:
+            Value: 26
+            FromValue: 26
+            ToValue: 26
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_None
+          Graphic_list_entry_10:
+            Value: 10002
+            FromValue: 10002
+            ToValue: 10002
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Off_DeAct
+          Graphic_list_entry_11:
+            Value: 10003
+            FromValue: 10003
+            ToValue: 10003
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Sp_DeAct
+          Graphic_list_entry_12:
+            Value: 10008
+            FromValue: 10008
+            ToValue: 10008
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Open_DeAct
+          Graphic_list_entry_13:
+            Value: 10009
+            FromValue: 10009
+            ToValue: 10009
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Close_DeAct
+          Graphic_list_entry_14:
+            Value: 10012
+            FromValue: 10012
+            ToValue: 10012
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Fix_DeAct
+          Graphic_list_entry_15:
+            Value: 10013
+            FromValue: 10013
+            ToValue: 10013
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Follow_DeAct
+          Graphic_list_entry_16:
+            Value: 10016
+            FromValue: 10016
+            ToValue: 10016
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Init_DeAct
+          Graphic_list_entry_17:
+            Value: 10023
+            FromValue: 10023
+            ToValue: 10023
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Freeze_DeAct
+          Graphic_list_entry_18:
+            Value: 20002
+            FromValue: 20002
+            ToValue: 20002
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Off_Act
+          Graphic_list_entry_19:
+            Value: 20003
+            FromValue: 20003
+            ToValue: 20003
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Sp_Act
+          Graphic_list_entry_20:
+            Value: 20008
+            FromValue: 20008
+            ToValue: 20008
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Open_Act
+          Graphic_list_entry_21:
+            Value: 20009
+            FromValue: 20009
+            ToValue: 20009
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Close_Act
+          Graphic_list_entry_22:
+            Value: 20012
+            FromValue: 20012
+            ToValue: 20012
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Fix_Act
+          Graphic_list_entry_23:
+            Value: 20013
+            FromValue: 20013
+            ToValue: 20013
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Follow_Act
+          Graphic_list_entry_24:
+            Value: 20016
+            FromValue: 20016
+            ToValue: 20016
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Init_Act
+          Graphic_list_entry_25:
+            Value: 20023
+            FromValue: 20023
+            ToValue: 20023
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Freeze_Act
+          Graphic_list_entry_26:
+            Value: 30002
+            FromValue: 30002
+            ToValue: 30002
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Off_GoTo
+          Graphic_list_entry_27:
+            Value: 30003
+            FromValue: 30003
+            ToValue: 30003
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Sp_GoTo
+          Graphic_list_entry_28:
+            Value: 30008
+            FromValue: 30008
+            ToValue: 30008
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Open_GoTo
+          Graphic_list_entry_29:
+            Value: 30009
+            FromValue: 30009
+            ToValue: 30009
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Close_GoTo
+          Graphic_list_entry_30:
+            Value: 30012
+            FromValue: 30012
+            ToValue: 30012
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Fix_GoTo
+          Graphic_list_entry_31:
+            Value: 30013
+            FromValue: 30013
+            ToValue: 30013
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Follow_GoTo
+          Graphic_list_entry_32:
+            Value: 30016
+            FromValue: 30016
+            ToValue: 30016
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Init_GoTo
+          Graphic_list_entry_33:
+            Value: 30023
+            FromValue: 30023
+            ToValue: 30023
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Freeze_GoTo
+          Graphic_list_entry_34:
+            Type: Range
+            Value: 50000
+            FromValue: 50000
+            ToValue: 59999
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Fault
+          Graphic_list_entry_35:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tcState_ValveV_Klappe_Close_DeAct
+      tcState_StateMachineIcon:
+        Entries:
+          Graphic_list_entry_0:
+            Value: 9001
+            FromValue: 9001
+            ToValue: 9001
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Starting
+          Graphic_list_entry_1:
+            Value: 9002
+            FromValue: 9002
+            ToValue: 9002
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Running
+          Graphic_list_entry_2:
+            Value: 9003
+            FromValue: 9003
+            ToValue: 9003
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Ending
+          Graphic_list_entry_3:
+            Value: 9004
+            FromValue: 9004
+            ToValue: 9004
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Complete
+          Graphic_list_entry_4:
+            Value: 9005
+            FromValue: 9005
+            ToValue: 9005
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Stopping
+          Graphic_list_entry_5:
+            Value: 9006
+            FromValue: 9006
+            ToValue: 9006
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Stopped
+          Graphic_list_entry_6:
+            Value: 9007
+            FromValue: 9007
+            ToValue: 9007
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Aborting
+          Graphic_list_entry_7:
+            Value: 9008
+            FromValue: 9008
+            ToValue: 9008
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Aborted
+          Graphic_list_entry_8:
+            Value: 9009
+            FromValue: 9009
+            ToValue: 9009
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Pausing
+          Graphic_list_entry_9:
+            Value: 9010
+            FromValue: 9010
+            ToValue: 9010
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Paused
+          Graphic_list_entry_10:
+            Value: 9011
+            FromValue: 9011
+            ToValue: 9011
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Resuming
+          Graphic_list_entry_11:
+            Value: 9012
+            FromValue: 9012
+            ToValue: 9012
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Holding
+          Graphic_list_entry_12:
+            Value: 9013
+            FromValue: 9013
+            ToValue: 9013
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Held
+          Graphic_list_entry_13:
+            Value: 9014
+            FromValue: 9014
+            ToValue: 9014
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Restarting
+          Graphic_list_entry_14:
+            Value: 9015
+            FromValue: 9015
+            ToValue: 9015
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Locking
+          Graphic_list_entry_15:
+            Value: 9016
+            FromValue: 9016
+            ToValue: 9016
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Locked
+          Graphic_list_entry_16:
+            Value: 9017
+            FromValue: 9017
+            ToValue: 9017
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Releasing
+          Graphic_list_entry_17:
+            Value: 9018
+            FromValue: 9018
+            ToValue: 9018
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Resetting
+          Graphic_list_entry_18:
+            Value: 9019
+            FromValue: 9019
+            ToValue: 9019
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Selected
+          Graphic_list_entry_19:
+            Value: 9020
+            FromValue: 9020
+            ToValue: 9020
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Queued
+          Graphic_list_entry_20:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tcStateMachine_Icon_Idle
+      tcState_UnitLine:
+        Entries:
+          Graphic_list_entry_0:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tcUnitStateLine_Icon_Undefined
+          Graphic_list_entry_1:
+            Value: 1
+            FromValue: 1
+            ToValue: 1
+            Graphic: GraphicLibrary.tcUnitStateLine_Icon_Filled
+          Graphic_list_entry_2:
+            Value: 2
+            FromValue: 2
+            ToValue: 2
+            Graphic: GraphicLibrary.tcUnitStateLine_Icon_Empty
+          Graphic_list_entry_3:
+            Value: 3
+            FromValue: 3
+            ToValue: 3
+            Graphic: GraphicLibrary.tcUnitStateLine_Icon_Flushed
+          Graphic_list_entry_4:
+            Value: 5
+            FromValue: 5
+            ToValue: 5
+            Graphic: GraphicLibrary.tcUnitStateLine_Icon_Clean
+          Graphic_list_entry_5:
+            Value: 6
+            FromValue: 6
+            ToValue: 6
+            Graphic: GraphicLibrary.tcUnitStateLine_Icon_NotClean
+          Graphic_list_entry_6:
+            Value: 7
+            FromValue: 7
+            ToValue: 7
+            Graphic: GraphicLibrary.tcUnitStateLine_Icon_Dry
+          Graphic_list_entry_7:
+            Value: 8
+            FromValue: 8
+            ToValue: 8
+            Graphic: GraphicLibrary.tcUnitStateLine_Icon_QA
+          Graphic_list_entry_8:
+            Value: 9
+            FromValue: 9
+            ToValue: 9
+            Graphic: GraphicLibrary.tcUnitStateLine_Icon_QAOK
+          Graphic_list_entry_9:
+            Value: 10
+            FromValue: 10
+            ToValue: 10
+            Graphic: GraphicLibrary.tcUnitStateLine_Icon_QANotOK
+          Graphic_list_entry_10:
+            Value: 11
+            FromValue: 11
+            ToValue: 11
+            Graphic: GraphicLibrary.tcUnitStateLine_Icon_Service
+          Graphic_list_entry_11:
+            Value: 12
+            FromValue: 12
+            ToValue: 12
+            Graphic: GraphicLibrary.tcUnitStateLine_Icon_Mixed
+          Graphic_list_entry_12:
+            Value: 13
+            FromValue: 13
+            ToValue: 13
+            Graphic: GraphicLibrary.tcUnitStateLine_Icon_Detergent
+      tcState_UnitTank:
+        Entries:
+          Graphic_list_entry_0:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tcUnitStateTank_Icon_Undefined
+          Graphic_list_entry_1:
+            Value: 1
+            FromValue: 1
+            ToValue: 1
+            Graphic: GraphicLibrary.tcUnitStateTank_Icon_Filled
+          Graphic_list_entry_2:
+            Value: 2
+            FromValue: 2
+            ToValue: 2
+            Graphic: GraphicLibrary.tcUnitStateTank_Icon_Empty
+          Graphic_list_entry_3:
+            Value: 3
+            FromValue: 3
+            ToValue: 3
+            Graphic: GraphicLibrary.tcUnitStateTank_Icon_Flushed
+          Graphic_list_entry_4:
+            Value: 4
+            FromValue: 4
+            ToValue: 4
+            Graphic: GraphicLibrary.tcUnitStateTank_Icon_Full
+          Graphic_list_entry_5:
+            Value: 5
+            FromValue: 5
+            ToValue: 5
+            Graphic: GraphicLibrary.tcUnitStateTank_Icon_Clean
+          Graphic_list_entry_6:
+            Value: 6
+            FromValue: 6
+            ToValue: 6
+            Graphic: GraphicLibrary.tcUnitStateTank_Icon_NotClean
+          Graphic_list_entry_7:
+            Value: 7
+            FromValue: 7
+            ToValue: 7
+            Graphic: GraphicLibrary.tcUnitStateTank_Icon_Dry
+          Graphic_list_entry_8:
+            Value: 8
+            FromValue: 8
+            ToValue: 8
+            Graphic: GraphicLibrary.tcUnitStateTank_Icon_QA
+          Graphic_list_entry_9:
+            Value: 9
+            FromValue: 9
+            ToValue: 9
+            Graphic: GraphicLibrary.tcUnitStateTank_Icon_QAOK
+          Graphic_list_entry_10:
+            Value: 10
+            FromValue: 10
+            ToValue: 10
+            Graphic: GraphicLibrary.tcUnitStateTank_Icon_QANotOK
+          Graphic_list_entry_11:
+            Value: 11
+            FromValue: 11
+            ToValue: 11
+            Graphic: GraphicLibrary.tcUnitStateTank_Icon_Service
+          Graphic_list_entry_12:
+            Value: 13
+            FromValue: 13
+            ToValue: 13
+            Graphic: GraphicLibrary.tcUnitStateTank_Icon_Detergent
+      tcState_StateMachineBG:
+        Entries:
+          Graphic_list_entry_0:
+            Value: 9001
+            FromValue: 9001
+            ToValue: 9001
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Starting
+          Graphic_list_entry_1:
+            Value: 9002
+            FromValue: 9002
+            ToValue: 9002
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Running
+          Graphic_list_entry_2:
+            Value: 9003
+            FromValue: 9003
+            ToValue: 9003
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Ending
+          Graphic_list_entry_3:
+            Value: 9004
+            FromValue: 9004
+            ToValue: 9004
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Complete
+          Graphic_list_entry_4:
+            Value: 9005
+            FromValue: 9005
+            ToValue: 9005
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Stopping
+          Graphic_list_entry_5:
+            Value: 9006
+            FromValue: 9006
+            ToValue: 9006
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Stopped
+          Graphic_list_entry_6:
+            Value: 9007
+            FromValue: 9007
+            ToValue: 9007
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Aborting
+          Graphic_list_entry_7:
+            Value: 9008
+            FromValue: 9008
+            ToValue: 9008
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Aborted
+          Graphic_list_entry_8:
+            Value: 9009
+            FromValue: 9009
+            ToValue: 9009
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Pausing
+          Graphic_list_entry_9:
+            Value: 9010
+            FromValue: 9010
+            ToValue: 9010
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Paused
+          Graphic_list_entry_10:
+            Value: 9011
+            FromValue: 9011
+            ToValue: 9011
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Resuming
+          Graphic_list_entry_11:
+            Value: 9012
+            FromValue: 9012
+            ToValue: 9012
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Holding
+          Graphic_list_entry_12:
+            Value: 9013
+            FromValue: 9013
+            ToValue: 9013
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Held
+          Graphic_list_entry_13:
+            Value: 9014
+            FromValue: 9014
+            ToValue: 9014
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Restarting
+          Graphic_list_entry_14:
+            Value: 9015
+            FromValue: 9015
+            ToValue: 9015
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Locking
+          Graphic_list_entry_15:
+            Value: 9016
+            FromValue: 9016
+            ToValue: 9016
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Locked
+          Graphic_list_entry_16:
+            Value: 9017
+            FromValue: 9017
+            ToValue: 9017
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Releasing
+          Graphic_list_entry_17:
+            Value: 9018
+            FromValue: 9018
+            ToValue: 9018
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Resetting
+          Graphic_list_entry_18:
+            Value: 9019
+            FromValue: 9019
+            ToValue: 9019
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Selected
+          Graphic_list_entry_19:
+            Value: 9020
+            FromValue: 9020
+            ToValue: 9020
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Queued
+          Graphic_list_entry_20:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tvPhase_StateMachine_Idle
+      tcState_DigitalOut:
+        Entries:
+          Graphic_list_entry_0:
+            Graphic: GraphicLibrary.tcState_DigitalOut_UNDEF
+          Graphic_list_entry_1:
+            Value: 1
+            FromValue: 1
+            ToValue: 1
+            Graphic: GraphicLibrary.tcState_DigitalOut_On
+          Graphic_list_entry_2:
+            Value: 3
+            FromValue: 3
+            ToValue: 3
+            Graphic: GraphicLibrary.tcState_DigitalOut_Sp
+          Graphic_list_entry_3:
+            Value: 4
+            FromValue: 4
+            ToValue: 4
+            Graphic: GraphicLibrary.tcState_DigitalOut_Fwd
+          Graphic_list_entry_4:
+            Value: 5
+            FromValue: 5
+            ToValue: 5
+            Graphic: GraphicLibrary.tcState_DigitalOut_Rev
+          Graphic_list_entry_5:
+            Value: 6
+            FromValue: 6
+            ToValue: 6
+            Graphic: GraphicLibrary.tcState_DigitalOut_Up
+          Graphic_list_entry_6:
+            Value: 7
+            FromValue: 7
+            ToValue: 7
+            Graphic: GraphicLibrary.tcState_DigitalOut_Down
+          Graphic_list_entry_7:
+            Value: 8
+            FromValue: 8
+            ToValue: 8
+            Graphic: GraphicLibrary.tcState_DigitalOut_Open
+          Graphic_list_entry_8:
+            Value: 9
+            FromValue: 9
+            ToValue: 9
+            Graphic: GraphicLibrary.tcState_DigitalOut_Close
+          Graphic_list_entry_9:
+            Value: 10
+            FromValue: 10
+            ToValue: 10
+            Graphic: GraphicLibrary.tcState_DigitalOut_Way1
+          Graphic_list_entry_10:
+            Value: 11
+            FromValue: 11
+            ToValue: 11
+            Graphic: GraphicLibrary.tcState_DigitalOut_Way2
+          Graphic_list_entry_11:
+            Value: 12
+            FromValue: 12
+            ToValue: 12
+            Graphic: GraphicLibrary.tcState_DigitalOut_Fix
+          Graphic_list_entry_12:
+            Value: 13
+            FromValue: 13
+            ToValue: 13
+            Graphic: GraphicLibrary.tcState_DigitalOut_Follow
+          Graphic_list_entry_13:
+            Value: 14
+            FromValue: 14
+            ToValue: 14
+            Graphic: GraphicLibrary.tcState_DigitalOut_Fast
+          Graphic_list_entry_14:
+            Value: 15
+            FromValue: 15
+            ToValue: 15
+            Graphic: GraphicLibrary.tcState_DigitalOut_Slow
+          Graphic_list_entry_15:
+            Value: 16
+            FromValue: 16
+            ToValue: 16
+            Graphic: GraphicLibrary.tcState_DigitalOut_Init
+          Graphic_list_entry_16:
+            Value: 19
+            FromValue: 19
+            ToValue: 19
+            Graphic: GraphicLibrary.tcState_DigitalOut_Full
+          Graphic_list_entry_17:
+            Value: 20
+            FromValue: 20
+            ToValue: 20
+            Graphic: GraphicLibrary.tcState_DigitalOut_Empty
+          Graphic_list_entry_18:
+            Value: 21
+            FromValue: 21
+            ToValue: 21
+            Graphic: GraphicLibrary.tcState_DigitalOut_NotFull
+          Graphic_list_entry_19:
+            Value: 22
+            FromValue: 22
+            ToValue: 22
+            Graphic: GraphicLibrary.tcState_DigitalOut_NotEmpty
+          Graphic_list_entry_20:
+            Value: 23
+            FromValue: 23
+            ToValue: 23
+            Graphic: GraphicLibrary.tcState_DigitalOut_Freeze
+          Graphic_list_entry_21:
+            Value: 24
+            FromValue: 24
+            ToValue: 24
+            Graphic: GraphicLibrary.tcState_DigitalOut_High
+          Graphic_list_entry_22:
+            Value: 25
+            FromValue: 25
+            ToValue: 25
+            Graphic: GraphicLibrary.tcState_DigitalOut_Low
+          Graphic_list_entry_23:
+            Value: 26
+            FromValue: 26
+            ToValue: 26
+            Graphic: GraphicLibrary.tcState_DigitalOut_None
+          Graphic_list_entry_24:
+            Value: 27
+            FromValue: 27
+            ToValue: 27
+            Graphic: GraphicLibrary.tcState_DigitalOut_iO
+          Graphic_list_entry_25:
+            Value: 28
+            FromValue: 28
+            ToValue: 28
+            Graphic: GraphicLibrary.tcState_DigitalOut_niO
+          Graphic_list_entry_26:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tcState_DigitalOut_Off
+      tvNavi_Level1_ButtonGrafic:
+        Entries:
+          Graphic_list_entry_0:
+            Value: 30000
+            FromValue: 30000
+            ToValue: 30000
+            Graphic: GraphicLibrary.tvNaviButtons_Alarm
+          Graphic_list_entry_1:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tvBlank
+          Graphic_list_entry_2:
+            Value: -32000
+            FromValue: -32000
+            ToValue: -32000
+            Graphic: GraphicLibrary.tvIcon_PageUp_Disable
+          Graphic_list_entry_3:
+            Value: -32001
+            FromValue: -32001
+            ToValue: -32001
+            Graphic: GraphicLibrary.tvIcon_PageDown_Disable
+          Graphic_list_entry_4:
+            Value: -30000
+            FromValue: -30000
+            ToValue: -30000
+            Graphic: GraphicLibrary.tvNaviButtons_AlarmDis
+          Graphic_list_entry_5:
+            Value: -31000
+            FromValue: -31000
+            ToValue: -31000
+            Graphic: GraphicLibrary.tvNaviButtons_SystemDis
+          Graphic_list_entry_6:
+            Value: 31000
+            FromValue: 31000
+            ToValue: 31000
+            Graphic: GraphicLibrary.tvNaviButtons_System
+          Graphic_list_entry_7:
+            Value: 1000
+            FromValue: 1000
+            ToValue: 1000
+            Graphic: GraphicLibrary.tvNaviButtons_Home
+          Graphic_list_entry_8:
+            Value: -1000
+            FromValue: -1000
+            ToValue: -1000
+            Graphic: GraphicLibrary.tvNaviButtons_HomeDis
+      tvNavi_Level1_ButtonGrafic_Sel:
+        Entries:
+          Graphic_list_entry_0:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tvBlank
+          Graphic_list_entry_1:
+            Value: 32000
+            FromValue: 32000
+            ToValue: 32000
+            Graphic: GraphicLibrary.tvIcon_PageUp
+          Graphic_list_entry_2:
+            Value: 32001
+            FromValue: 32001
+            ToValue: 32001
+            Graphic: GraphicLibrary.tvIcon_PageDown
+          Graphic_list_entry_3:
+            Value: 30000
+            FromValue: 30000
+            ToValue: 30000
+            Graphic: GraphicLibrary.tvNaviButtons_AlarmAkt
+          Graphic_list_entry_4:
+            Value: 31000
+            FromValue: 31000
+            ToValue: 31000
+            Graphic: GraphicLibrary.tvNaviButtons_SystemAkt
+          Graphic_list_entry_5:
+            Value: 1000
+            FromValue: 1000
+            ToValue: 1000
+            Graphic: GraphicLibrary.tvNaviButtons_HomeAkt
+      tcButton_State:
+        Entries:
+          Graphic_list_entry_0:
+            Value: 10001
+            FromValue: 10001
+            ToValue: 10001
+            Graphic: GraphicLibrary.tcState_Button_ON_INACTIV
+          Graphic_list_entry_1:
+            Value: 10002
+            FromValue: 10002
+            ToValue: 10002
+            Graphic: GraphicLibrary.tcState_Button_OFF_INACTIV
+          Graphic_list_entry_2:
+            Value: 10003
+            FromValue: 10003
+            ToValue: 10003
+            Graphic: GraphicLibrary.tcState_Button_SP_INACTIV
+          Graphic_list_entry_3:
+            Value: 10004
+            FromValue: 10004
+            ToValue: 10004
+            Graphic: GraphicLibrary.tcState_Button_FWD_INACTIV
+          Graphic_list_entry_4:
+            Value: 10005
+            FromValue: 10005
+            ToValue: 10005
+            Graphic: GraphicLibrary.tcState_Button_REV_INACTIV
+          Graphic_list_entry_5:
+            Value: 10006
+            FromValue: 10006
+            ToValue: 10006
+            Graphic: GraphicLibrary.tcState_Button_UP_INACTIV
+          Graphic_list_entry_6:
+            Value: 10007
+            FromValue: 10007
+            ToValue: 10007
+            Graphic: GraphicLibrary.tcState_Button_DOWN_INACTIV
+          Graphic_list_entry_7:
+            Value: 10008
+            FromValue: 10008
+            ToValue: 10008
+            Graphic: GraphicLibrary.tcState_Button_OPEN_INACTIV
+          Graphic_list_entry_8:
+            Value: 10009
+            FromValue: 10009
+            ToValue: 10009
+            Graphic: GraphicLibrary.tcState_Button_CLOSE_INACTIV
+          Graphic_list_entry_9:
+            Value: 10010
+            FromValue: 10010
+            ToValue: 10010
+            Graphic: GraphicLibrary.tcState_Button_WAY1_INACTIV
+          Graphic_list_entry_10:
+            Value: 10011
+            FromValue: 10011
+            ToValue: 10011
+            Graphic: GraphicLibrary.tcState_Button_WAY2_INACTIV
+          Graphic_list_entry_11:
+            Value: 10012
+            FromValue: 10012
+            ToValue: 10012
+            Graphic: GraphicLibrary.tcState_Button_FIX_INACTIV
+          Graphic_list_entry_12:
+            Value: 10013
+            FromValue: 10013
+            ToValue: 10013
+            Graphic: GraphicLibrary.tcState_Button_FOLLOW_INACTIV
+          Graphic_list_entry_13:
+            Value: 10014
+            FromValue: 10014
+            ToValue: 10014
+            Graphic: GraphicLibrary.tcState_Button_FAST_INACTIV
+          Graphic_list_entry_14:
+            Value: 10015
+            FromValue: 10015
+            ToValue: 10015
+            Graphic: GraphicLibrary.tcState_Button_SLOW_INACTIV
+          Graphic_list_entry_15:
+            Value: 10016
+            FromValue: 10016
+            ToValue: 10016
+            Graphic: GraphicLibrary.tcState_Button_INIT_INACTIV
+          Graphic_list_entry_16:
+            Value: 10019
+            FromValue: 10019
+            ToValue: 10019
+            Graphic: GraphicLibrary.tcState_Button_FULL_INACTIV
+          Graphic_list_entry_17:
+            Value: 10020
+            FromValue: 10020
+            ToValue: 10020
+            Graphic: GraphicLibrary.tcState_Button_EMPTY_INACTIV
+          Graphic_list_entry_18:
+            Value: 10021
+            FromValue: 10021
+            ToValue: 10021
+            Graphic: GraphicLibrary.tcState_Button_NOTFULL_INACTIV
+          Graphic_list_entry_19:
+            Value: 10022
+            FromValue: 10022
+            ToValue: 10022
+            Graphic: GraphicLibrary.tcState_Button_NOTEMPTY_INACTIV
+          Graphic_list_entry_20:
+            Value: 10023
+            FromValue: 10023
+            ToValue: 10023
+            Graphic: GraphicLibrary.tcState_Button_FREEZE_INACTIV
+          Graphic_list_entry_21:
+            Value: 10027
+            FromValue: 10027
+            ToValue: 10027
+            Graphic: GraphicLibrary.tcState_Button_IO_INACTIV
+          Graphic_list_entry_22:
+            Value: 10028
+            FromValue: 10028
+            ToValue: 10028
+            Graphic: GraphicLibrary.tcState_Button_nIO_INACTIV
+          Graphic_list_entry_23:
+            Value: 14009
+            FromValue: 14009
+            ToValue: 14009
+            Graphic: GraphicLibrary.tcState_Button_UPPERSEAT_INACTIV
+          Graphic_list_entry_24:
+            Value: 15009
+            FromValue: 15009
+            ToValue: 15009
+            Graphic: GraphicLibrary.tcState_Button_LOWERSEAT_INACTIV
+          Graphic_list_entry_25:
+            Value: 20001
+            FromValue: 20001
+            ToValue: 20001
+            Graphic: GraphicLibrary.tcState_Button_ON_STABLE
+          Graphic_list_entry_26:
+            Value: 20002
+            FromValue: 20002
+            ToValue: 20002
+            Graphic: GraphicLibrary.tcState_Button_OFF_STABLE
+          Graphic_list_entry_27:
+            Value: 20003
+            FromValue: 20003
+            ToValue: 20003
+            Graphic: GraphicLibrary.tcState_Button_SP_STABLE
+          Graphic_list_entry_28:
+            Value: 20004
+            FromValue: 20004
+            ToValue: 20004
+            Graphic: GraphicLibrary.tcState_Button_FWD_STABLE
+          Graphic_list_entry_29:
+            Value: 20005
+            FromValue: 20005
+            ToValue: 20005
+            Graphic: GraphicLibrary.tcState_Button_REV_STABLE
+          Graphic_list_entry_30:
+            Value: 20006
+            FromValue: 20006
+            ToValue: 20006
+            Graphic: GraphicLibrary.tcState_Button_UP_STABLE
+          Graphic_list_entry_31:
+            Value: 20007
+            FromValue: 20007
+            ToValue: 20007
+            Graphic: GraphicLibrary.tcState_Button_DOWN_STABLE
+          Graphic_list_entry_32:
+            Value: 20008
+            FromValue: 20008
+            ToValue: 20008
+            Graphic: GraphicLibrary.tcState_Button_OPEN_STABLE
+          Graphic_list_entry_33:
+            Value: 20009
+            FromValue: 20009
+            ToValue: 20009
+            Graphic: GraphicLibrary.tcState_Button_CLOSE_STABLE
+          Graphic_list_entry_34:
+            Value: 20010
+            FromValue: 20010
+            ToValue: 20010
+            Graphic: GraphicLibrary.tcState_Button_WAY1_STABLE
+          Graphic_list_entry_35:
+            Value: 20011
+            FromValue: 20011
+            ToValue: 20011
+            Graphic: GraphicLibrary.tcState_Button_WAY2_STABLE
+          Graphic_list_entry_36:
+            Value: 20012
+            FromValue: 20012
+            ToValue: 20012
+            Graphic: GraphicLibrary.tcState_Button_FIX_STABLE
+          Graphic_list_entry_37:
+            Value: 20013
+            FromValue: 20013
+            ToValue: 20013
+            Graphic: GraphicLibrary.tcState_Button_FOLLOW_STABLE
+          Graphic_list_entry_38:
+            Value: 20014
+            FromValue: 20014
+            ToValue: 20014
+            Graphic: GraphicLibrary.tcState_Button_FAST_STABLE
+          Graphic_list_entry_39:
+            Value: 20015
+            FromValue: 20015
+            ToValue: 20015
+            Graphic: GraphicLibrary.tcState_Button_SLOW_STABLE
+          Graphic_list_entry_40:
+            Value: 20016
+            FromValue: 20016
+            ToValue: 20016
+            Graphic: GraphicLibrary.tcState_Button_INIT_STABLE
+          Graphic_list_entry_41:
+            Value: 20019
+            FromValue: 20019
+            ToValue: 20019
+            Graphic: GraphicLibrary.tcState_Button_FULL_STABLE
+          Graphic_list_entry_42:
+            Value: 20020
+            FromValue: 20020
+            ToValue: 20020
+            Graphic: GraphicLibrary.tcState_Button_EMPTY_STABLE
+          Graphic_list_entry_43:
+            Value: 20021
+            FromValue: 20021
+            ToValue: 20021
+            Graphic: GraphicLibrary.tcState_Button_NOTFULL_STABLE
+          Graphic_list_entry_44:
+            Value: 20022
+            FromValue: 20022
+            ToValue: 20022
+            Graphic: GraphicLibrary.tcState_Button_NOTEMPTY_STABLE
+          Graphic_list_entry_45:
+            Value: 20023
+            FromValue: 20023
+            ToValue: 20023
+            Graphic: GraphicLibrary.tcState_Button_FREEZE_STABLE
+          Graphic_list_entry_46:
+            Value: 20027
+            FromValue: 20027
+            ToValue: 20027
+            Graphic: GraphicLibrary.tcState_Button_IO_STABLE
+          Graphic_list_entry_47:
+            Value: 20028
+            FromValue: 20028
+            ToValue: 20028
+            Graphic: GraphicLibrary.tcState_Button_nIO_STABLE
+          Graphic_list_entry_48:
+            Value: 24009
+            FromValue: 24009
+            ToValue: 24009
+            Graphic: GraphicLibrary.tcState_Button_UPPERSEAT_STABLE
+          Graphic_list_entry_49:
+            Value: 25009
+            FromValue: 25009
+            ToValue: 25009
+            Graphic: GraphicLibrary.tcState_Button_LOWERSEAT_STABLE
+          Graphic_list_entry_50:
+            Value: 30001
+            FromValue: 30001
+            ToValue: 30001
+            Graphic: GraphicLibrary.tcState_Button_ON_INACTIV_NE
+          Graphic_list_entry_51:
+            Value: 30002
+            FromValue: 30002
+            ToValue: 30002
+            Graphic: GraphicLibrary.tcState_Button_OFF_INACTIV_NE
+          Graphic_list_entry_52:
+            Value: 30003
+            FromValue: 30003
+            ToValue: 30003
+            Graphic: GraphicLibrary.tcState_Button_SP_INACTIV_NE
+          Graphic_list_entry_53:
+            Value: 30004
+            FromValue: 30004
+            ToValue: 30004
+            Graphic: GraphicLibrary.tcState_Button_FWD_INACTIV_NE
+          Graphic_list_entry_54:
+            Value: 30005
+            FromValue: 30005
+            ToValue: 30005
+            Graphic: GraphicLibrary.tcState_Button_REV_INACTIV_NE
+          Graphic_list_entry_55:
+            Value: 30006
+            FromValue: 30006
+            ToValue: 30006
+            Graphic: GraphicLibrary.tcState_Button_UP_INACTIV_NE
+          Graphic_list_entry_56:
+            Value: 30007
+            FromValue: 30007
+            ToValue: 30007
+            Graphic: GraphicLibrary.tcState_Button_DOWN_INACTIV_NE
+          Graphic_list_entry_57:
+            Value: 30008
+            FromValue: 30008
+            ToValue: 30008
+            Graphic: GraphicLibrary.tcState_Button_OPEN_INACTIV_NE
+          Graphic_list_entry_58:
+            Value: 30009
+            FromValue: 30009
+            ToValue: 30009
+            Graphic: GraphicLibrary.tcState_Button_CLOSE_INACTIV_NE
+          Graphic_list_entry_59:
+            Value: 30010
+            FromValue: 30010
+            ToValue: 30010
+            Graphic: GraphicLibrary.tcState_Button_WAY1_INACTIV_NE
+          Graphic_list_entry_60:
+            Value: 30011
+            FromValue: 30011
+            ToValue: 30011
+            Graphic: GraphicLibrary.tcState_Button_WAY2_INACTIV_NE
+          Graphic_list_entry_61:
+            Value: 30012
+            FromValue: 30012
+            ToValue: 30012
+            Graphic: GraphicLibrary.tcState_Button_FIX_INACTIV_NE
+          Graphic_list_entry_62:
+            Value: 30013
+            FromValue: 30013
+            ToValue: 30013
+            Graphic: GraphicLibrary.tcState_Button_FOLLOW_INACTIV_NE
+          Graphic_list_entry_63:
+            Value: 30014
+            FromValue: 30014
+            ToValue: 30014
+            Graphic: GraphicLibrary.tcState_Button_FAST_INACTIV_NE
+          Graphic_list_entry_64:
+            Value: 30015
+            FromValue: 30015
+            ToValue: 30015
+            Graphic: GraphicLibrary.tcState_Button_SLOW_INACTIV_NE
+          Graphic_list_entry_65:
+            Value: 30016
+            FromValue: 30016
+            ToValue: 30016
+            Graphic: GraphicLibrary.tcState_Button_INIT_INACTIV_NE
+          Graphic_list_entry_66:
+            Value: 30019
+            FromValue: 30019
+            ToValue: 30019
+            Graphic: GraphicLibrary.tcState_Button_FULL_INACTIV_NE
+          Graphic_list_entry_67:
+            Value: 30020
+            FromValue: 30020
+            ToValue: 30020
+            Graphic: GraphicLibrary.tcState_Button_EMPTY_INACTIV_NE
+          Graphic_list_entry_68:
+            Value: 30021
+            FromValue: 30021
+            ToValue: 30021
+            Graphic: GraphicLibrary.tcState_Button_NOTFULL_INACTIV_NE
+          Graphic_list_entry_69:
+            Value: 30022
+            FromValue: 30022
+            ToValue: 30022
+            Graphic: GraphicLibrary.tcState_Button_NOTEMPTY_INACTIV_NE
+          Graphic_list_entry_70:
+            Value: 30023
+            FromValue: 30023
+            ToValue: 30023
+            Graphic: GraphicLibrary.tcState_Button_FREEZE_INACTIV_NE
+          Graphic_list_entry_71:
+            Value: 30027
+            FromValue: 30027
+            ToValue: 30027
+            Graphic: GraphicLibrary.tcState_Button_IO_INACTIV_NE
+          Graphic_list_entry_72:
+            Value: 30028
+            FromValue: 30028
+            ToValue: 30028
+            Graphic: GraphicLibrary.tcState_Button_nIO_INACTIV_NE
+          Graphic_list_entry_73:
+            Value: 34009
+            FromValue: 34009
+            ToValue: 34009
+            Graphic: GraphicLibrary.tcState_Button_UPPERSEAT_INACTIV_NE
+          Graphic_list_entry_74:
+            Value: 35009
+            FromValue: 35009
+            ToValue: 35009
+            Graphic: GraphicLibrary.tcState_Button_LOWERSEAT_INACTIV_NE
+          Graphic_list_entry_75:
+            Value: 50001
+            FromValue: 50001
+            ToValue: 50001
+            Graphic: GraphicLibrary.tcState_Button_ON_STABLE_NE
+          Graphic_list_entry_76:
+            Value: 50002
+            FromValue: 50002
+            ToValue: 50002
+            Graphic: GraphicLibrary.tcState_Button_OFF_STABLE_NE
+          Graphic_list_entry_77:
+            Value: 50003
+            FromValue: 50003
+            ToValue: 50003
+            Graphic: GraphicLibrary.tcState_Button_SP_STABLE_NE
+          Graphic_list_entry_78:
+            Value: 50004
+            FromValue: 50004
+            ToValue: 50004
+            Graphic: GraphicLibrary.tcState_Button_FWD_STABLE_NE
+          Graphic_list_entry_79:
+            Value: 50005
+            FromValue: 50005
+            ToValue: 50005
+            Graphic: GraphicLibrary.tcState_Button_REV_STABLE_NE
+          Graphic_list_entry_80:
+            Value: 50006
+            FromValue: 50006
+            ToValue: 50006
+            Graphic: GraphicLibrary.tcState_Button_UP_STABLE_NE
+          Graphic_list_entry_81:
+            Value: 50007
+            FromValue: 50007
+            ToValue: 50007
+            Graphic: GraphicLibrary.tcState_Button_DOWN_STABLE_NE
+          Graphic_list_entry_82:
+            Value: 50008
+            FromValue: 50008
+            ToValue: 50008
+            Graphic: GraphicLibrary.tcState_Button_OPEN_STABLE_NE
+          Graphic_list_entry_83:
+            Value: 50009
+            FromValue: 50009
+            ToValue: 50009
+            Graphic: GraphicLibrary.tcState_Button_CLOSE_STABLE_NE
+          Graphic_list_entry_84:
+            Value: 50010
+            FromValue: 50010
+            ToValue: 50010
+            Graphic: GraphicLibrary.tcState_Button_WAY1_STABLE_NE
+          Graphic_list_entry_85:
+            Value: 50011
+            FromValue: 50011
+            ToValue: 50011
+            Graphic: GraphicLibrary.tcState_Button_WAY2_STABLE_NE
+          Graphic_list_entry_86:
+            Value: 50012
+            FromValue: 50012
+            ToValue: 50012
+            Graphic: GraphicLibrary.tcState_Button_FIX_STABLE_NE
+          Graphic_list_entry_87:
+            Value: 50013
+            FromValue: 50013
+            ToValue: 50013
+            Graphic: GraphicLibrary.tcState_Button_FOLLOW_STABLE_NE
+          Graphic_list_entry_88:
+            Value: 50014
+            FromValue: 50014
+            ToValue: 50014
+            Graphic: GraphicLibrary.tcState_Button_FAST_STABLE_NE
+          Graphic_list_entry_89:
+            Value: 50015
+            FromValue: 50015
+            ToValue: 50015
+            Graphic: GraphicLibrary.tcState_Button_SLOW_STABLE_NE
+          Graphic_list_entry_90:
+            Value: 50016
+            FromValue: 50016
+            ToValue: 50016
+            Graphic: GraphicLibrary.tcState_Button_INIT_STABLE_NE
+          Graphic_list_entry_91:
+            Value: 50019
+            FromValue: 50019
+            ToValue: 50019
+            Graphic: GraphicLibrary.tcState_Button_FULL_STABLE_NE
+          Graphic_list_entry_92:
+            Value: 50020
+            FromValue: 50020
+            ToValue: 50020
+            Graphic: GraphicLibrary.tcState_Button_EMPTY_STABLE_NE
+          Graphic_list_entry_93:
+            Value: 50021
+            FromValue: 50021
+            ToValue: 50021
+            Graphic: GraphicLibrary.tcState_Button_NOTFULL_STABLE_NE
+          Graphic_list_entry_94:
+            Value: 50022
+            FromValue: 50022
+            ToValue: 50022
+            Graphic: GraphicLibrary.tcState_Button_NOTEMPTY_STABLE_NE
+          Graphic_list_entry_95:
+            Value: 50023
+            FromValue: 50023
+            ToValue: 50023
+            Graphic: GraphicLibrary.tcState_Button_FREEZE_STABLE_NE
+          Graphic_list_entry_96:
+            Value: 50027
+            FromValue: 50027
+            ToValue: 50027
+            Graphic: GraphicLibrary.tcState_Button_IO_STABLE_NE
+          Graphic_list_entry_97:
+            Value: 50028
+            FromValue: 50028
+            ToValue: 50028
+            Graphic: GraphicLibrary.tcState_Button_nIO_STABLE_NE
+          Graphic_list_entry_98:
+            Value: 54009
+            FromValue: 54009
+            ToValue: 54009
+            Graphic: GraphicLibrary.tcState_Button_UPPERSEAT_STABLE_NE
+          Graphic_list_entry_99:
+            Value: 55009
+            FromValue: 55009
+            ToValue: 55009
+            Graphic: GraphicLibrary.tcState_Button_LOWERSEAT_STABLE_NE
+          Graphic_list_entry_100:
+            IsDefaultEntry: True
+            Graphic: GraphicLibrary.tcState_Button_DEF
+          Graphic_list_entry_101:
+            Value: 10031
+            FromValue: 10031
+            ToValue: 10031
+            Graphic: GraphicLibrary.tcState_Button_ReqAck_INACTIV
+          Graphic_list_entry_102:
+            Value: 10030
+            FromValue: 10030
+            ToValue: 10030
+            Graphic: GraphicLibrary.tcState_Button_RANGE2_INACTIV
+          Graphic_list_entry_103:
+            Value: 10029
+            FromValue: 10029
+            ToValue: 10029
+            Graphic: GraphicLibrary.tcState_Button_RANGE1_INACTIV
+          Graphic_list_entry_104:
+            Value: 20031
+            FromValue: 20031
+            ToValue: 20031
+            Graphic: GraphicLibrary.tcState_Button_ReqAck_STABLE
+          Graphic_list_entry_105:
+            Value: 20030
+            FromValue: 20030
+            ToValue: 20030
+            Graphic: GraphicLibrary.tcState_Button_RANGE2_STABLE
+          Graphic_list_entry_106:
+            Value: 20029
+            FromValue: 20029
+            ToValue: 20029
+            Graphic: GraphicLibrary.tcState_Button_RANGE1_STABLE
+          Graphic_list_entry_107:
+            Value: 30031
+            FromValue: 30031
+            ToValue: 30031
+            Graphic: GraphicLibrary.tcState_Button_ReqAck_INACTIV_NE
+          Graphic_list_entry_108:
+            Value: 30030
+            FromValue: 30030
+            ToValue: 30030
+            Graphic: GraphicLibrary.tcState_Button_RANGE2_INACTIV_NE
+          Graphic_list_entry_109:
+            Value: 30029
+            FromValue: 30029
+            ToValue: 30029
+            Graphic: GraphicLibrary.tcState_Button_RANGE1_INACTIV_NE
+          Graphic_list_entry_110:
+            Value: 50031
+            FromValue: 50031
+            ToValue: 50031
+            Graphic: GraphicLibrary.tcState_Button_ReqAck_STABLE_NE
+          Graphic_list_entry_111:
+            Value: 50030
+            FromValue: 50030
+            ToValue: 50030
+            Graphic: GraphicLibrary.tcState_Button_RANGE2_STABLE_NE
+          Graphic_list_entry_112:
+            Value: 50029
+            FromValue: 50029
+            ToValue: 50029
+            Graphic: GraphicLibrary.tcState_Button_RANGE1_STABLE_NE
