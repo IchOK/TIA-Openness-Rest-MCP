@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{7C2A1F4E-6B8D-4E3A-9F1C-2D5A8B7E6C01}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>WinCC.GraphicsDesigner.Addins</RootNamespace>
+    <AssemblyName>WinCC.GraphicsDesigner.Addins</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+    <RegisterForComInterop>false</RegisterForComInterop>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="GRAFEXELib">
+      <HintPath>C:\Program Files (x86)\Siemens\WinCC\bin\Interop.GRAFEXELib.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Addins\TemplateLibrary\TemplateLibraryAddin.cs" />
+    <Compile Include="Addins\TemplateLibrary\TemplateLibraryForm.cs" />
+    <Compile Include="Addins\TemplateLibrary\TemplateLibraryService.cs" />
+    <Compile Include="Addins\TemplateLibrary\TemplateLog.cs" />
+    <Compile Include="Addins\TemplateLibrary\TemplateRow.cs" />
+    <Compile Include="Addins\UserObjectReplacer\ComValues.cs" />
+    <Compile Include="Addins\UserObjectReplacer\LibraryChoiceColumn.cs" />
+    <Compile Include="Addins\UserObjectReplacer\LibraryIndex.cs" />
+    <Compile Include="Addins\UserObjectReplacer\ObjectScanner.cs" />
+    <Compile Include="Addins\UserObjectReplacer\PropertyCopier.cs" />
+    <Compile Include="Addins\UserObjectReplacer\ReplaceLog.cs" />
+    <Compile Include="Addins\UserObjectReplacer\ReplacementService.cs" />
+    <Compile Include="Addins\UserObjectReplacer\UserObjectReplacerAddin.cs" />
+    <Compile Include="Addins\UserObjectReplacer\UserObjectReplacerForm.cs" />
+    <Compile Include="Addins\UserObjectReplacer\UserObjectRow.cs" />
+    <Compile Include="Host\AddinCatalog.cs" />
+    <Compile Include="Host\Connect.cs" />
+    <Compile Include="Host\Extensibility.cs" />
+    <Compile Include="Host\GraphicsSession.cs" />
+    <Compile Include="Host\IGraphicsAddin.cs" />
+    <Compile Include="Host\MainForm.cs" />
+    <Compile Include="Host\MenuFallbackForm.cs" />
+    <Compile Include="Host\MenuInstaller.cs" />
+    <Compile Include="Host\ProjectLanguages.cs" />
+    <Compile Include="Host\SingleInstance.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.manifest" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PostBuildEvent>if exist "$(TargetPath)" "C:\Windows\Microsoft.NET\Framework\v4.0.30319\RegAsm.exe" /codebase /nologo "$(TargetPath)"
+reg add "HKCU\Software\Siemens\WINCC\Graphic-Settings\VBA\6.0\Addins\WinCC.GraphicsDesigner.Addins.Connect" /f
+reg add "HKCU\Software\Siemens\WINCC\Graphic-Settings\VBA\6.0\Addins\WinCC.GraphicsDesigner.Addins.Connect" /v FriendlyName /t REG_SZ /d "WinCC Graphics Designer Add-ins" /f
+reg add "HKCU\Software\Siemens\WINCC\Graphic-Settings\VBA\6.0\Addins\WinCC.GraphicsDesigner.Addins.Connect" /v Description /t REG_SZ /d "Anwenderobjekte ersetzen und Vorlagen in die Projektbibliothek kopieren" /f
+reg add "HKCU\Software\Siemens\WINCC\Graphic-Settings\VBA\6.0\Addins\WinCC.GraphicsDesigner.Addins.Connect" /v LoadBehavior /t REG_DWORD /d 3 /f
+reg add "HKCU\Software\Siemens\WINCC\Graphic-Settings\VBA\6.0\Addins\WinCC.GraphicsDesigner.Addins.Connect" /v CommandLineSafe /t REG_DWORD /d 0 /f</PostBuildEvent>
+    <WinFrameworkDir Condition="'$(WinFrameworkDir)' == ''">C:\Windows\Microsoft.NET\Framework\v4.0.30319\</WinFrameworkDir>
+  </PropertyGroup>
+</Project>
